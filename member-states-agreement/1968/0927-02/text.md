@@ -1,0 +1,19 @@
+PROTOCOL on Convention on jurisdiction and the enforcement of judgments in civil and commercial matters - 1968 Brussels Convention /* Consolidated version CF 498Y0126(01) */
+The High Contracting Parties have agreed upon the following provisions, which shall be annexed to the Convention:
+Article I
+Any person domiciled in Luxembourg who is sued in a court of another Contracting State pursuant to Article 5 (1) may refuse to submit to the jurisdiction of that court. If the defendant does not enter an appearance the court shall declare of its own motion that it has no jurisdiction.
+An agreement conferring jurisdiction, within the meaning of Article 17, shall be valid with respect of a person domiciled in Luxembourg only if that person has expressly and specifically so agreed.
+Article II
+Without prejudice to any more favourable provisions of national laws, persons domiciled in a Contracting State who are being prosecuted in the criminal courts of another Contracting State of which they are not nationals for an offence which was not intentionally committed may he defended by persons qualified to do so, even if they do not appear in person.
+However, the court seised of the matter may order appearance in person; in the case of failure to appear, a judgment given in the civil action without the person concerned having had the opportunity to arrange for his defence need not be recognized or enforced in the other Contracting States.
+Article III
+In proceedings for the issue of an order for enforcement, no charge, duty or fee calculated by reference to the value of the matter in issue may be levied in the State in which enforcement is sought.
+Article IV
+Judicial and extrajudicial documents drawn up in one Contracting State which have to be served on persons in another Contracting State shall be transmitted in accordance with the procedures laid down in the conventions and agreements concluded between the Contracting States.
+Unless the State in which service is to take place objects by declaration to the Secretary-General of the Council of the European Communities, such documents may also be sent by the appropriate public officers of the State in which the document has been drawn up directly to the appropriate public officers of the State in which the addressee is to be found. In this case the officer of the State of origin shall send a copy of the document to the officer of the State addressed who is competent to forward it to the addressee. The document shall be forwarded in the manner specified by the law of the State addressed. The forwarding shall be recorded by a certificate sent directly to the officer of the State of origin.
+Article V
+The jurisdiction specified in Articles 6 (2) and 10 in actions on a warranty or guarantee or in any other third party proceedings may not be resorted to in the Federal Republic of Germany. In that State, any person domiciled in another Contracting State may be sued in the courts in pursuance of Articles 68, 72, 73 and 74 of the code of civil procedure (Zivilprozeßordnung) concerning third-party notices.
+Judgments given in the other Contracting States by virtue of Article 6 (2) or 10 shall be recognized and enforced in the Federal Republic of Germany in accordance with Title III. Any effects which judgments given in that State may have on third parties by application of Articles 68, 72, 73 and 74 of the code of civil procedure (Zivilprozeßordnung) shall also be recognized in the other Contracting States.
+Article VI
+The Contracting States shall communicate to the Secretary-General of the Council of the European Communities the text of any provisions of their laws which amend either those articles of their laws mentioned in the Convention or the lists of courts specified in Section 2 of Title III of the Convention.
+In witness whereof, the undersigned Plenipotentiaries have signed this Protocol.
