@@ -1,0 +1,3 @@
+# Article 3b
+1. Where the Commission considers that information provided by the person or undertaking concerned with regard to an investment project communicated to it, is incomplete, it shall request all necessary information. Where the person or undertaking concerned responds to such a request, the Commission shall inform that person or undertaking of receipt of the response.
+2. Where the person or undertaking concerned does not provide the information requested within a prescribed period provided by the Commission or provides incomplete information, the Commission shall send a reminder, allowing an appropriate additional period within which the information shall be provided.
