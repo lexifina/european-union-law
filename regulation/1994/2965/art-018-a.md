@@ -1,0 +1,4 @@
+# Article 18a
+1. Regulation (EC) No 1049/2001 of the European Parliament and of the Council of 30 May 2001 regarding public access to European Parliament, Council and Commission documents ( 3 ) shall apply to documents held by the Centre.
+2. The Management Board shall adopt the practical arrangements for implementing Regulation (EC) No 1049/2001 within six months of entry into force of Council Regulation (EC) No 1645/2003 of 18 June 2003 amending Regulation (EC) No 2965/94 setting up a Translation Centre for bodies of the European Union ( 4 ).
+3. Decisions taken by the Centre pursuant to Article 8 of Regulation (EC) No 1049/2001 may give rise to the lodging of a complaint to the Ombudsman or form the subject of an action before the Court of Justice, under the conditions laid down in Articles 195 and 230 of the Treaty respectively.
