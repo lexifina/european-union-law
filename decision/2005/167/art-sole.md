@@ -1,0 +1,2 @@
+# Sole article
+The appropriations from budget heading 17.04.02 of the budget of the European Union for 2005 may be used up to a maximum amount of EUR 25 000 to make the final payments in the framework of the action 'publishing and disseminating in CD-ROM form the technical and scientific materials related to the OIE Global Conference on animal welfare held in February 2004', approved by the Commission on 5 December 2003.
