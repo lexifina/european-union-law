@@ -1,0 +1,3 @@
+1. The Conformity Assessment Body in Annex A is removed from the list of EC Conformity Assessment Bodies under the Sectoral Chapter for electrical equipment and electro-magnetic compatibility in Annex 1 of the Agreement.
+2. The Conformity Assessment Bodies in Annex B are removed from the list of Swiss Conformity Assessment Bodies under the Sectoral Chapter for measuring instruments and prepackages in Annex 1 of the Agreement.
+3. This Decision, done in duplicate, shall be signed by the Co-Chairs or other persons authorised to act on behalf of the Parties. This Decision shall be effective from the date of the later of these signatures.
