@@ -1,0 +1,5 @@
+1. A schedule of specific commitments and a list of exemptions from Article II concerning financial services annexed to this Protocol relating to a Member shall, upon the entry into force of this Protocol for that Member, replace the financial services sections of the schedule of specific commitments and the list of Article II exemptions of that Member.
+2. This Protocol shall be open for acceptance, by signature or otherwise, by the Member concerned until 29 January 1999.
+3. This Protocol shall enter into force on the 30th day following the date of its acceptance by all Members concerned. If by 30 January 1999 it has not been accepted by all Members concerned, those Members which have accepted it before that date may, within a period of 30 days thereafter, decide on its entry into force.
+4. This Protocol shall be deposited with the Director-General of the WTO. The Director-General of the WTO shall promptly furnish to each Member of the WTO a certified copy of this Protocol and notifications of acceptances thereof pursuant to paragraph 3.
+5. This Protocol shall be registered in accordance with the provisions of Article 102 of the Charter of the United Nations.
