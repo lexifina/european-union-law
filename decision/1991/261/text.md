@@ -1,0 +1,4 @@
+It is hereby declared that Australia is recognized as being free from Erwinia amylovora (Burr.) Winsl. et al. Article 2
+This Decision is addressed to the Member States. Done at Brussels, 2 May 1991. For the Commission
+Ray MAC SHARRY
+Member of the Commission (1) OJ No L 26, 31. 1. 1977, p. 20. (2) OJ No L 16, 22. 1. 1991, p. 29.
