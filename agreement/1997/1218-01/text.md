@@ -1,0 +1,5 @@
+1. Upon the entry into force of this Protocol, a schedule of specific commitments and a list of exemptions from Article II concerning basic telecommunications annexed to this Protocol relating to a Member shall, in accordance with the terms specified therein, supplement or modify the schedule of specific commitments and the list of Article II exemptions of that Member.
+2. This Protocol shall be open for acceptance, by signature or otherwise, by the Members concerned until 30 November 1997.
+3. The Protocol shall enter into force on 1 January 1998 provided it has been accepted by all Members concerned. If by 1 December 1997 the Protocol has not been accepted by all Members concerned, those Members which have accepted it by that date may decide, prior to 1 January 1998, on its entry into force.
+4. This Protocol shall be deposited with the Director-General of the WTO. The Director-General of the WTO shall promptly furnish to each Member of the WTO a certified copy of this Protocol and notifications of acceptances thereof.
+5. This Protocol shall be registered in accordance with the provisions of Article 102 of the Charter of the United Nations.
