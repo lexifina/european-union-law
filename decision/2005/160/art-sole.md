@@ -1,0 +1,3 @@
+# Sole article
+1. The exchange of letters between the United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA) and the Commission of the European Communities concerning their cooperation in the framework of disaster response (in case of simultaneous interventions in a country affected by a disaster), contained in the Annex, is hereby approved.
+2. The Member of the Commission responsible for Environment and the Member of the Commission responsible for Development and Humanitarian Aid, or the persons designated by them for this purpose, are authorised to sign the exchange of letters on behalf of the Commission of the European Communities.
