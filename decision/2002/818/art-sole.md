@@ -1,0 +1,3 @@
+# Sole article
+1. The granting of subsidies to certain Korean producers of commercial vessels appears to be inconsistent with the obligations of that country under the World Trade Organisation Agreement and, in particular under the SCM Agreement, and constitutes an 'obstacle to trade' within the meaning of Article 2(1) of Regulation (EC) No 3286/94.
+2. The Community will initiate dispute settlement proceedings against Korea under the Understanding on the Rules and Procedures for the Settlement of Disputes and other relevant WTO provisions with a view to securing removal of the obstacle to trade.
