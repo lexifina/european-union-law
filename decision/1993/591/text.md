@@ -1,0 +1,1 @@
+The Council shall henceforth be called the 'Council of the European Union' and shall be so designated, in particular in all the acts which it adopts, including those adopted under Titles V and VI of the Treaty on European Union; political declarations which the Council adopts under the common foreign and security policy will thus be made in the name of 'the European Union'.
