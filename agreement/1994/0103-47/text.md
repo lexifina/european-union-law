@@ -1,0 +1,1 @@
+In the light of the results of two-yearly reviews of the state of their cooperation in the fisheries sector, the Contracting Parties will seek to develop this cooperation on a harmonious, mutually beneficial basis and within the framework of their respective fisheries policies. The first review will take place before the end of 1993.
