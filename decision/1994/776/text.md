@@ -1,0 +1,6 @@
+1. The Council of the European Union will appoint a European Union Ombudsman for Mostar for the duration of the European Union administration.
+2. He will be independent in the performance of his duties. He will reside in Mostar.
+3. Any natural person residing in the European Union administrated area and any legal person operating in that area directly and individually concerned, who claims that his/her rights have been violated by a decision of the European Union Administrator based on a Regulation introduced pursuant to Article 10 (3) of the Memorandum of Understanding may bring that decision to the attention of the European Union Ombudsman for Mostar. The Ombudsman may deal with the matter only if all other legal remedies have been exhausted.
+4. The European Union Ombudsman for Mostar may address recommendations concerning claims referred to in paragraph 3 to the European Union Administrator. If, in a serious matter, the Administrator does not agree with the Ombudsman's recommendations, the Ombudsman may refer the matter to the Council of the European Union together with a written comment by the European Union Administrator.
+5. This Decision shall enter into force as from today's date.
+6. This Decision shall be published in the Official Journal.
