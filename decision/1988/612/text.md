@@ -1,0 +1,2 @@
+Article 1 The last subparagraph of Article 1 (a) of Decision 82/740/EEC is hereby replaced by the following:
+´The inclusion in this category of the arrondissements of Hasselt, Masseik, and Tongeren in the province of Limburg shall be limited to a period ending on 22 July 1991; the Commission shall review the socio-economic situation of those arrondissements before that period expires.' Article 2 This Decision is addressed to the Kingdom of Belgium.
