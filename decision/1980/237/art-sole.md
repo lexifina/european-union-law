@@ -1,0 +1,3 @@
+# Sole article
+An ad hoc Advisory Committee on the Reprocessing of Irradiated Nuclear Fuels is hereby set up, with terms of reference as set out in the Annex hereto.
+The Committee shall be composed of experts from public bodies and from undertakings concerned with the various aspects of reprocessing referred to in the Commission communication, three experts being appointed by the Government of each Member State and three representatives by the Commission. The Committee shall elect its own chairman. Secretariat services shall be provided by the General Secretariat of the Council. The Committee may, by common consent, call upon the services of experts from non-member States and from undertakings in non-member States in an advisory capacity.
