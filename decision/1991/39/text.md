@@ -1,0 +1,4 @@
+On the basis of the facts in its possession the Commission considers that the circular letter concerning motor oils notified by SA D'Ieteren NV on 12 February 1988, as amended by circular letter of 22 June 1989, does not fulfil the conditions for application of Article 85 (1) of the EEC Treaty. Article 2
+This Decision is addressed to SA D'Ieteren NV, rue du Mail 50, B-1050 Brussels. Done at Brussels, 19 December 1990. For the Commission
+Leon BRITTAN
+Vice-President (1) OJ No 13, 21. 2. 1962, p. 204/62. (2) OJ No C 119, 13. 5. 1989, p. 14. (3) OJ No L 15, 18. 1. 1985, p. 16. (4) Emphasis in the original. (5) A paragraph concerning the use of additives (products intended to be mixed with the oil in the engine, gearbox, etc. of a vehicule), subsequently substantially modified by a further circular, is not considered in this proceeding and is omitted here. (6) See footnote (2) on page 43 of this Official Journal.
