@@ -1,0 +1,2 @@
+# Sole article
+The following subparagraph shall be added to Article 14 of the rules of procedure attached to Decision No 1/73 of the Association Council (Article 2) setting up the Association Committee, as follows: 'The Commission of the European Communities shall chair the Committee and provide the secretariat on behalf of the European Community. The Chairman of the Committee may, in agreement with the two parties, shorten the time limits specified in Article 8(1) and (2), in order to take account of the requirements of a particular case.'
