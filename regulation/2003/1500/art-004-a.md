@@ -1,0 +1,2 @@
+# Article 4a
+As regards release for free circulation in the Czech Republic, Estonia, Cyprus, Latvia, Lithuania, Hungary, Malta, Poland, Slovenia and Slovakia as of 1 May 2004 of the steel products covered by this Regulation and shipped before 1 May 2004, an import document shall not be required provided that the goods were shipped before 1 May 2004 and that the bill of lading or another transport document deemed to be equivalent by Community authorities proving the shipment date, has been presented.
