@@ -1,0 +1,10 @@
+AGREEMENT in the form of an exchange of letters on consultations between the European Community and the Kingdom of Thailand under GATT Article XXIII on rice
+A. Letter from the European Community
+Your Excellency,
+I have the honour to confirm the understanding reached between the European Community and the Kingdom of Thailand on the European Community's tariff quotas on broken rice and manioc starch to be effective from 1 April 1996 as appeared in the note annexed to this Exchange of Letters.
+In addition to the above understanding, the two parties further agree that they shall review jointly, at the request of either party, the functioning of the 'representative price` system for rice. If it appears to either party that the functioning of the system is materially impeding trade flows between the parties, the Commission of the European Communities in consultation with the Government of the Kingdom of Thailand shall examine significant problems identified with a view to implementing appropriate solutions. It is the expectation of the two parties that such a review should not be necessary before the year 1998.
+On the basis of the above understanding and agreement, the two parties agree to suspend the current consultations under Article XXIII of the GATT 1994.
+The aforementioned suspension agreement and the annex appertaining thereto shall be without prejudice to the rights and obligations of either party under the World Trade Organization (WTO). However, both parties will not exercise their rights so long as the annual tariff quotas are opened and remain effective for the year concerned; the party exercising the right will give a two-month notice prior to the end of the relevant quota year.
+This letter and Your Excellency's identical letter shall constitute the agreement between the two parties on the suspension of the current consultations under Article XXIII of the GATT 1994.
+Please accept, Your Excellency, the assurance of my highest consideration.
+On behalf of the Council of the European Union
