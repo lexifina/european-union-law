@@ -1,0 +1,5 @@
+# Sole article
+Pending the formal conclusion of the Second Additional Protocols, the relevant Articles which shall be applied on a provisional basis from 1 January 1995, are as follows:
+- Articles 1 and 2 of the Second Additional Protocol to the Europe Agreement between the European Communities and their Member States, of the one part, and Romania, of the other part, and to the Interim Agreement on trade and trade-related matters between the European Economic Community and the European Coal and Steel Community, of the one part, and Romania, of the other part,
+- Articles 1 and 2 of the Second Additional Protocol to the Europe Agreement between the European Communities and their Member States, of the one part, and the Republic of Bulgaria, of the other part, and to the Interim Agreement on trade and trade-related matters between the European Economic Community and the European Coal and Steel Community, of the one part, and the Republic of Bulgaria, of the other part.
+The texts of the initialled Second Additional Protocols including the relevant Articles are attached to this Decision.
