@@ -1,0 +1,2 @@
+# Sole article
+The implementing rules necessary for the application of the competition provisions referred to in Article 63 (1) (i), (1) (ii) and (2) of the Europe Agreement establishing an association between the European Communities and their Member States, of the one part, and the Republic of Poland, of the other part, and the rules implementing Article 8 (1) (i), (1) (ii) and (2) of Protocol 2 on ECSC products to that Agreement, as set out in the Annex to this Decision are hereby adopted.
