@@ -1,0 +1,2 @@
+# Article 1a
+For the funding of parties and foundations, the Bureau shall adopt at the beginning of every parliamentary term an indicative multiannual financial framework, based on reference values for the basic amount per party and for the additional amount linked to the number of MEPs being a member of the party concerned. This framework will constitute the prime reference for the budgetary authority of the European Parliament during the annual budgetary procedure, without affecting the powers of the budgetary authority as defined by the Treaty.
