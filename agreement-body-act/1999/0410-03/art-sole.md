@@ -1,0 +1,2 @@
+# Sole article
+The necessary rules for the implementation of Article 64(1)(i) and (ii) and Article 64(2) of the Europe Agreement establishing an association between the European Communities and their Member States, of the one part, and Romania, of the other part, and the rules for the implementation of Article 9(1)(1) and (2) and Article 9(2) of Protocol 2 on ECSC products to the Europe Agreement, as set out in the Annex to this Decision, are hereby adopted.
