@@ -1,0 +1,4 @@
+# Sole article
+1. The common action to be taken by the Member States with respect to the adoption of a single world-wide high-definition television production standard by the Plenary Assembly of the International Radio Consultative Committee in 1990 shall be based on the proposal arising from the Eureka 95 project.
+2. The common action shall be carried out, after consultation between representatives of the Member States and the Commission, at the meeting to be held to prepare the recommendation concerning a single world-wide high-definition television production standard to be adopted by the Plenary Assembly of the International Radio Consultative Committee.
+3. If the consultations referred to in paragraph 2 do not lead to agreement, the points of disagreement shall if necessary be brought before Council bodies.
