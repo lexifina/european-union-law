@@ -1,0 +1,5 @@
+# Article 23c
+1. The Contracting Parties shall use the personal data exchanged in application of this Convention solely for the purposes of this Convention and for other customs approved treatment or use of goods succeeding the T1 or T2 procedure. This limitation shall not, however, prevent the use of that data for the purpose of investigation and legal proceedings following a T1 or T2 operation. In this case the competent authorities which supplied that information shall be notified of such use without delay.
+2. The Contracting Parties commit themselves to take the necessary measures to ensure, as far as the processing of personal data exchanged in application of this Convention is concerned, a protection of personal data at least equivalent to the principles of the Convention of the Council of Europe of 28 January 1981 for the protection of individuals with regard to automatic processing of personal data.
+3. Each Contracting Party takes the necessary measures by way of effective controls to guarantee the observation of this Article.
+Loading lists
