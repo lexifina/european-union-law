@@ -1,0 +1,2 @@
+# Sole article
+The position to be adopted by the European Community for a decision by the Management entities, under the Agreement between the Government of the United States of America and the European Community on the coordination of energy-efficient labelling programmes for office equipment, on the monitor specifications in Annex C, part II, to the Agreement shall be based on the attached draft decision.
