@@ -1,0 +1,2 @@
+# Sole article
+The anti-dumping proceeding concerning imports of hot-rolled bars and rods, in irregularly wound coils, of iron or non-alloy steel, other than free cutting steel, of circular cross-section, measuring less than 14 mm in diameter, of a type used for concrete reinforcement and other types not used for tyre cord, containing by weight less than 0,25 % of carbon, currently classifiable within CN codes 7213 91 10, 7213 91 41 and 7213 91 49 and originating in Turkey, is hereby terminated.
