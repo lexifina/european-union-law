@@ -1,0 +1,5 @@
+# Article 41d
+1. Where a staff member or person entitled to a retirement or invalidity pension dies leaving no spouse entitled to a survivor's pension, the dependent children within the meaning of Article 7 of Annex IV shall be entitled to an orphan's pension in accordance with Article 20 of Annex VI.
+2. The same pension entitlement shall apply to children who fulfil the above conditions in the event of the death or remarriage of the spouse recipient of a survivor's pension, as provided for in Article 41c.
+3. Where a staff member or person entitled to a retirement or invalidity pension dies but the conditions set out in the first paragraph are not satisfied, the dependent children within the meaning of Article 7 of Annex IV shall be entitled to orphan's pension in accordance with the conditions referred to in Article 20 of Annex VI. However, this pension shall be equal to half the pension calculated in accordance with that Article.
+4. Each child being dependent within the meaning of Article 7 of Annex IV on a staff member whose spouse, not being a staff member, dies shall be entitled to an orphan's pension of twice the amount of dependent child allowance.
