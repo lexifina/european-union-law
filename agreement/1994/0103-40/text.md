@@ -1,0 +1,1 @@
+For the purposes of this Agreement, 'ECU` means the ECU as defined by the competent Community authorities. In all acts referred to in the Annexes to the Agreement, 'European unit of account` shall be replaced by 'ECU`.
