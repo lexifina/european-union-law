@@ -1,0 +1,6 @@
+# Sole article
+For measures under the Food Aid Convention of 1971 taken pursuant to the Decisions adopted by the institutions of the Community, in addition to the expenditure referred to in Article 6 of Council Regulation (EEC) No 1703/72 1 of 3 August 1972 amending Regulation (EEC) No 2052/69 on the Community financing of expenditure arising from the implementation of the Food Aid Convention of 1967 and laying down rules for the Community financing of expenditure arising from the implementation of the Food Aid Convention of 1971, provision may be made, in exceptional or urgent cases, for Community financing, wholly or partly, of the following expenditure: - the value, at the fob or equivalent stage, of cereals or rice in the form of goods not included in Annex II to the Treaty, less the expenditure covered by Article 6 of Regulation (EEC) No 1703/72;
+- forwarding costs to the frontier of the country of destination and, if necessary, to the destination itself;
+- distribution costs, where the goods are distributed through an international agency.
+Such cases shall be determined by the Council, acting unanimously on a proposal from the Commission.
+In such cases, Article 10 (1) of Regulation (EEC) No 1703/72 shall apply mutatis mutandis and the expenditure shall be financed from the food aid credits of the budget of the European Communities.
