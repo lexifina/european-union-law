@@ -1,0 +1,2 @@
+# Sole article
+The Member States concerned commit themselves to promote the adoption in all the Caribbean dependent or associated territories referred to in Annex IA of Council Decision 2001/822/EC of 27 November 2001 on the association of the overseas countries and territories with the European Community(1) of the same measures that the Member States adopt and implement under any Community rules to be adopted on the taxation of savings.
