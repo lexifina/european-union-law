@@ -1,0 +1,2 @@
+As regards the supply of skimmed-milk powder and butter to Bulgaria provided for in Article 1 (1) and (2) of Regulation (EEC) No 879/91, the dates '1 June 1991' and '1 July 1991' in Articles 2 (2) (e) and 5 (4) of that Regulation are hereby replaced by '1 July 1991' and '31 July 1991' respectively. Article 2
+This Regulation shall enter into force on the day of its publication in the Official Journal of the European Communities. This Regulation shall be binding in its entirety and directly applicable in all Member States.
