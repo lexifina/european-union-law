@@ -1,0 +1,2 @@
+# Sole article
+The restructuring programme and business plans submitted to the Commission by the Czech Republic pursuant to Article 2 of the Additional Protocol to the Europe Agreement establishing an association between the European Communities and their Member States, of the one part, and the Czech Republic, of the other part, with regard to an extension of the period laid down in Article 8(4) of Protocol 2 to the Europe Agreement, are in compliance with the requirements of Article 8(4) of Protocol 2.
