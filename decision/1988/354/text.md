@@ -1,0 +1,3 @@
+Article 1 The recommendation of the Customs Cooperation Council of 13 June 1985 on the temporary admission of radio and television production and broadcasting equipment is hereby accepted on behalf of the Community with immediate effect, subject to the conditions of application set out in Annex I.
+The text of the recommendation is set out in Annex II.
+Article 2 The President of the Council shall designate the person empowered to notify the General-Secretariat of the Customs Cooperation Council of the acceptance of the recommendation by the Community, with immediate effect, subject to the conditions of application referred to in Article 1.
