@@ -1,0 +1,2 @@
+# Article 1a
+A regulation pursuant to Article 1 may stipulate the conditions which may lead to the exclusion from its application of certain parallel networks of similar agreements or concerted practices operating on particular market; when these circumstances are fulfilled the Commission may establish this by means of regulation and fix a period at the expiry of which the Regulation pursuant to Article 1 would no longer be applicable in respect of the relevant agreements or concerted practices on that market; such period must not be shorter than six months.
