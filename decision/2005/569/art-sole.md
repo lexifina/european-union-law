@@ -1,0 +1,3 @@
+# Sole article
+From 1 August, 1 September, 1 October, 1 November and 1 December 2004 and 1 January 2005 the weightings applicable to the remuneration payable in the currency of the country of employment of officials, temporary staff and contract staff of the European Communities serving in third countries and of certain officials remaining in post in the 10 new Member States for a maximum period of fifteen months after accession shall be adjusted as shown in the Annex hereto.
+The exchange rates for the calculation of such remuneration shall be those used for implementation of the general budget of the European Union for the month preceding the dates referred to in the first paragraph.
