@@ -1,0 +1,2 @@
+# Sole article
+The implementing rules for the application of the provisions on State aid referred to in Article 64(1)(iii) and Article 64(2) pursuant to Article 64(3) of the Europe Agreement establishing an association between the European Communities and their Member States, of the one part, and the Czech Republic of the other part, and in Article 8(1)(iii) and Article 8(2) of Protocol 2 on ECSC products to that Agreement as set out in the Annex to this Decision, are hereby adopted.
