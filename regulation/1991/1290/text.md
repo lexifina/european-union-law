@@ -1,0 +1,2 @@
+For the new invitation to tender opened pursuant to Regulation (EEC) No 879/91 and in view of the tenders forwarded to the Commission on 8 May 1991, the maximum price for the cost of the supply of 2 000 tonnes of skimmed-milk powder to Romania, shall be ECU 116,35 per tonne. Article 2
+This Regulation shall enter into force on the day of its publication in the Official Journal of the European Communities. This Regulation shall be binding in its entirety and directly applicable in all Member States.
