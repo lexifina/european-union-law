@@ -1,0 +1,3 @@
+Whereas, for the purposes of achieving the objectives of the Union, the Member States regard the rules governing simplified extradition procedures between the Member States of the European Union as a matter of common interest coming under the cooperation provided for in Title VI of the Treaty;
+HAVING DECIDED that the Convention, the text of which is given in the Annex and which is signed today by the Representatives of the Governments of the Member States of the Union, is hereby drawn up;
+RECOMMENDS that it be adopted by the Member States in accordance with their respective constitutional rules.
