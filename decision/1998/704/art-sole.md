@@ -1,0 +1,3 @@
+# Sole article
+The extension, by the Commission, for and on behalf of the Community, of the duration of the Agreement among the European Atomic Energy Community, the Government of Japan, the Government of the Russian Federation and the Government of the United States of America on cooperation in the engineering design activities for the international thermonuclear experimental reactor is hereby approved.
+The text of the Amendment extending the ITER EDA Agreement is annexed to this Decision, together with the text of the Understandings for the extension of the duration of the ITER EDA Agreement.
