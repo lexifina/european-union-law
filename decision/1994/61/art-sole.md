@@ -1,0 +1,5 @@
+# Sole article
+1. The Czech Republic and the Slovak Republic shall assume separate liability for respectively two thirds and one third of all the payments of principal, interest and fees associated with the servicing of the Community medium-term loan of ECU 375 million granted to the Czech and Slovak Federal Republic (CSFR) pursuant to Decision 91/106/EEC.
+2. To this end, the Commission is authorized to make in conjunction with the authorities of the Czech and the Slovak Republics, after consultation of the Monetary Committee, the necessary adjustments to the original Loan Agreement between the Community and the CSFR.
+3. The terms and conditions stipulated in Decision 91/106/EEC shall apply mutatis mutandis to the arrangements to be entered into pursuant to paragraph 2 and the financial terms of the original Loan Agreement shall be preserved.
+4. All related costs that may be incurred by the Community in concluding and carrying out the arrangements provided for by this Decision shall be borne by the Czech Republic and the Slovak Republic as to two thirds and one third respectively.
