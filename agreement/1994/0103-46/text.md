@@ -1,0 +1,1 @@
+The Contracting Parties consider that the Agreement does not affect the transitional periods accorded to Spain and Portugal by the Act of their accession to the European Communities, which could remain after the entry into force of the Agreement, independently of the transitional periods provided for in the Agreement itself.
