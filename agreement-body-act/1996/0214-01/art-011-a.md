@@ -1,0 +1,7 @@
+# Article 11a
+1. Any third country may become a Contracting Party to this Convention if invited to do so by the depositary of the Convention following a decision of the Joint Committee.
+2. A third country invited to become a Contracting Party to this Convention shall do so by lodging an instrument of accession with the General Secretariat of the Council of the European Communities. The said instrument shall be accompanied by a translation of the Convention into the official language(s) of the acceding country.
+3. The accession shall become effective on the first day of the second month following the lodging of the instrument of accession.
+4. The depositary shall notify all Contracting Parties of the date on which the instrument of accession was lodged and the date on which the accession will become effective.
+5. Recommendations and decisions of the Joint Committee referred to in Article 11 (2) and (3) adopted between the date referred to in paragraph 1 of this Article and the date on which accession becomes effective shall also be communicated to the invited third country via the General Secretariat of the Council of the European Communities.
+A declaration accepting such acts shall be inserted either in the instrument of accession or in a separate instrument lodged with the General Secretariat of the Council of the European Communities within six months of the communication. If the declaration is not lodged within that period the accession shall be considered void.`
