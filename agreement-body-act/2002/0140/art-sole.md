@@ -1,0 +1,2 @@
+# Sole article
+The following subparagraph shall be added to Article 2 of Decision No 3/64 of the Association Council setting up the Association Committee, as follows: 'The Commission of the European Communities shall chair the Committee and provide the secretariat on behalf of the European Community. The Chairman may, in agreement with the two parties, shorten the time limits specified in Article 7(1) and (2) of Decision No 1/64 of the Association Council, in order to take account of the requirements of a particular case.'
