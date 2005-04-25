@@ -1,0 +1,1 @@
+to accept these applications for admission; the conditions of admission and the adjustments to the Treaties on which the European Union is founded, entailed by such admission, are to be the subject of an agreement between the Member States, the Republic of Bulgaria and Romania.
