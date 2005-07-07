@@ -1,0 +1,2 @@
+Sole article
+The anti-dumping proceeding concerning imports of tube or pipe fittings (other than cast fittings, flanges and threaded fittings), of iron or steel (not including stainless steel), with a greatest external diameter not exceeding 609,6 mm, of a kind used for butt-welding or other purposes, normally declared within CN codes 7307 93 11 , 7307 93 19 , 7307 99 30 and 7307 99 90 and originating in Taiwan and Vietnam is hereby terminated.
