@@ -1,0 +1,3 @@
+# Sole article
+The President of the Council is hereby authorised to designate the person(s) empowered to sign, on behalf of the Community and its Member States, the Protocol to the Framework Agreement for Trade and Cooperation between the European Community and its Member States, on the one hand, and the Republic of Korea, on the other hand, to take account of the accession of the Czech Republic, the Republic of Estonia, the Republic of Cyprus, the Republic of Latvia, the Republic of Lithuania, the Republic of Hungary, the Republic of Malta, the Republic of Poland, the Republic of Slovenia and the Slovak Republic to the European Union.
+The text of the Protocol is attached to this Decision.
