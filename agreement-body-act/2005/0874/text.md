@@ -1,0 +1,3 @@
+1. The conformity assessment bodies in the Annex are added to the list of Swiss conformity assessment bodies under the sectoral chapter for pressure vessels in Annex 1 to the Agreement.
+2. The specific scope of listing, in terms of products and conformity assessment procedures, of the conformity assessment bodies indicated in the Annex has been agreed by the Parties and will be maintained by them.
+This Decision, done in duplicate, shall be signed by representatives of the Committee who are authorised to act on behalf of the Parties for the purposes of amending the Agreement. This Decision shall be effective from the date of the later of these signatures.
