@@ -1,0 +1,3 @@
+1. The conformity assessment body in the Annex is added to the list of Swiss conformity assessment bodies under the sectoral chapter for motor vehicles in Annex 1 to the Agreement.
+2. The specific scope of listing, in terms of products and conformity assessment procedures, of the conformity assessment body indicated in the Annex has been agreed by the Parties and will be maintained by them.
+This Decision, done in duplicate, shall be signed by representatives of the Committee who are authorized to act on behalf of the Parties for the purposes of amending the Agreement. This Decision shall be effective from the date of the later of these signatures.
