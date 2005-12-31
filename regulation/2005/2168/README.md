@@ -1,0 +1,6 @@
+# Commission Regulation (EC) No 2168/2005 of 23 December 2005 amending Regulation (EC) No 1831/94 concerning irregularities and the recovery of sums wrongly paid in connection with the financing of the Cohesion Fund and the organisation of an information system in this field
+
+Regulation 2005/2168 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005R2168>
+
+In force from 2005-12-31 to 2007-01-15, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2007-01-15 regulation-2005-2168`.
