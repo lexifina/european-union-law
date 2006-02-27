@@ -1,0 +1,2 @@
+# Sole article
+The position to be adopted by the Community within the Association Council on the amendment of Annex I to the Agreement establishing an association between the European Community and its Member States, of the one part, and the Republic of Chile, of the other part, to take into account the consolidation of the tariff preferences granted to Chile by the Community scheme of generalised tariff preferences (GSP), shall be based on the draft Decision of the Association Council annexed to this Decision.
