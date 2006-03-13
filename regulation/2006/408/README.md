@@ -1,0 +1,6 @@
+# Commission Regulation (EC) No 408/2006 of 9 March 2006 amending Regulation (EC) No 936/97 opening and providing for the administration of tariff quotas for high-quality fresh, chilled and frozen beef and for frozen buffalo meat
+
+Regulation 2006/408 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006R0408>
+
+In force from 2006-03-13 to 2008-08-23, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2008-08-23 regulation-2006-408`.
