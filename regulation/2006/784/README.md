@@ -1,0 +1,6 @@
+# Commission Regulation (EC) No 784/2006 of 24 May 2006 modifying Regulation (EC) No 323/2006 derogating from Regulation (EC) No 174/1999 as regards the term of validity of export licences in the milk and milk products sector
+
+Regulation 2006/784 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006R0784>
+
+In force from 2006-05-25 to 2010-12-11, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2010-12-11 regulation-2006-784`.
