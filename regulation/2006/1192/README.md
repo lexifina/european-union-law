@@ -1,0 +1,6 @@
+# Commission Regulation (EC) No 1192/2006 of 4 August 2006 implementing Regulation (EC) No 1774/2002 of the European Parliament and of the Council as regards lists of approved plants in Member States (Text with EEA relevance)
+
+Regulation 2006/1192 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006R1192>
+
+In force from 2006-08-08 to 2011-03-03, as the Publications Office records it. The source names as ending it: 32011R0142. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2011-03-03 regulation-2006-1192`.
