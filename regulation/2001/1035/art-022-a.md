@@ -1,0 +1,2 @@
+# Article 22a
+If a Member State has cause to sell or dispose of seized or confiscated Dissostichus spp., it shall issue a specially validated catch document. This catch document shall include a statement specifying the reasons for that validation and describe the circumstances under which the seized or confiscated fish are moving into trade. To the extent practicable, Member States shall ensure that no financial benefit from the sale or disposal of this fish accrue to the perpetrators of the illegal fishing activities.
