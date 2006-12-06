@@ -1,0 +1,2 @@
+# Sole article
+The position to be adopted by the European Community for a decision by the Joint Committee, set up under Article 7 of the Agreement between the European Community and the United States of America on the Mutual Recognition of Certificates of Conformity for Marine Equipment, adopting its Rules of Procedure, shall be based on the draft Joint Committee decision annexed to this Decision.
