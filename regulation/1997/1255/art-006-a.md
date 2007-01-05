@@ -1,0 +1,2 @@
+# Article 6a
+This Regulation shall be amended by the Council, acting by a qualified majority, on a proposal from the Commission, with a view in particular to adapting it to technological and scientific progress, except as regards any amendments to the Annex which are necessary to adapt it to the animal health situation which may be adopted in accordance with the procedure laid down in Article 31(2) of Regulation (EC) No 1/2005.

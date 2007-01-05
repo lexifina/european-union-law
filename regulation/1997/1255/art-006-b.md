@@ -1,0 +1,2 @@
+# Article 6b
+The Member States shall apply the provisions of Article 26 of Council Regulation (EC) No 1/2005 to penalise any infringement of the provisions of this Regulation and shall take all measures necessary to ensure that they are implemented. he Member States shall notify those provisions to the Commission by 1 May 2004 at the latest and shall notify it without delay of any subsequent amendment affecting them.
