@@ -1,0 +1,10 @@
+# Article 80t
+Caging operations
+1. The Member State under whose jurisdiction the fattening or farming farm for bluefin tuna is located shall submit within one week of the completion of the caging operation a caging report, validated by an observer, to the Member State or CPC whose flag vessels have fished the tuna and to the Commission. The Commission shall promptly forward that information to the ICCAT Secretariat. This report shall contain the information included in the caging declaration as referred to in Article 4 b of Regulation (EC) No 1936/2001.
+2. When the fattening or farming farms are located in the High Seas, paragraph 1 shall apply, mutatis mutandis, to Member States where the natural or legal persons responsible for fattening or farming farms are established.
+3. Before any transfer activity, the flag Member State or the flag CPC of the catching vessel shall be informed by the competent authority of the fattening or farming farm Member State of the transfer into cage of quantities caught by fishing vessels flying its flag.
+The flag Member State of the catching vessel shall request the competent authority of the fattening or farming farm Member State to proceed to the seizure of the catches and the release of the fish into the sea if it considers on receipt of that information that:
+(a) the fishing vessel declared to have caught the fish had not sufficient individual quota for bluefin tuna put into the cage or,
+(b) the quantity of fish has not been duly reported and not taken into account for the calculation of any quota that may be applicable or,
+(c) the fishing vessel declared to have caught the fish is not authorised to fish for bluefin tuna.
+4. The master of a Community fishing vessel shall complete and transmit to the flag Member State or to the flag CPC the ICCAT transfer declaration not later than 15 days after the date of transfer to tug vessels or to the cage, in accordance with the format set out in Part III of Annex XVIa. The transfer declaration shall accompany the transferred fish during transport to the cage.
