@@ -1,0 +1,6 @@
+# 2007/661/EC: Council Decision of 9 October 2007 appointing an Italian member and an Italian alternate member to the Committee of the Regions
+
+Decision 2007/661 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32007D0661>
+
+In force from 2007-10-09 to 2010-01-25, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2010-01-25 decision-2007-661`.
