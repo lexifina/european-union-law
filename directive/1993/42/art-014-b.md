@@ -1,0 +1,7 @@
+# Article 14b
+Particular health monitoring measures
+Where a Member State considers, in relation to a given product or group of products, that, in order to ensure protection of health and safety and/or to ensure that public health requirements are observed, such products should be withdrawn from the market, or their placing on the market and putting into service should be prohibited, restricted or subjected to particular requirements, it may take any necessary and justified transitional measures.
+The Member State shall then inform the Commission and all other Member States, giving the reasons for its decision.
+The Commission shall, whenever possible, consult the interested Parties and the Member States.
+The Commission shall adopt its opinion, indicating whether the national measures are justified or not. The Commission shall inform all the Member States and the consulted interested Parties thereof.
+When appropriate, the necessary measures designed to amend non-essential elements of this Directive, relating to withdrawal from the market, prohibition of placing on the market and putting into service of a certain product or group of products or to restrictions or introduction of particular requirements in order for such products to be put on the market, shall be adopted in accordance with the regulatory procedure with scrutiny referred to in Article 7(3). On imperative grounds of urgency, the Commission may use the urgency procedure referred to in Article 7(4).
