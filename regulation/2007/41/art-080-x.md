@@ -1,0 +1,5 @@
+# Article 80x
+Market measures
+1. Community trade, landing, imports, exports, placing in cages for fattening or farming, re-exports and transhipments of eastern Atlantic and Mediterranean bluefin tuna species that are not accompanied by accurate, complete, and validated documentation required by this Chapter shall be prohibited.
+2. Community trade, imports, landings, placing in cages for fattening or farming, fattening, processing, exports, re-exports and the transhipment of eastern Atlantic and Mediterranean bluefin tuna (thunnus thynnus) caught by fishing vessels whose flag State either does not have a quota, catch limit or allocation of fishing effort for eastern Atlantic and Mediterranean bluefin tuna, under the terms of ICCAT management and conservation measures, or when the flag State fishing possibilities are exhausted, shall be prohibited.
+3. Community trade, imports, landings, processing, exports from fattening or farming farms that do not comply with ICCAT Recommendation 2006[07] on bluefin Tuna Farming shall be prohibited.
