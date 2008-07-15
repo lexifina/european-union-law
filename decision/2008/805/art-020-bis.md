@@ -1,0 +1,2 @@
+# Article 20bis
+In furtherance of the efforts of the Parties to find an acceptable solution to the matters referred to in Article 20(2), the Party or Signatory CARIFORUM State against which a finding has been notified to the CARIFORUM-EC Trade and Development Committee may also seek recourse to a Mediator, in accordance with the provisions of Article 205(2)-205(5). The Mediator's opinion shall be notified within the period of three months referred to in Article 20(4)(b).
