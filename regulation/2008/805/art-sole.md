@@ -1,0 +1,4 @@
+# Sole article
+The partial interim review of the anti-dumping measures applicable to imports of large rainbow trout (Oncorhynchus mykiss) whether fresh, chilled or frozen, whether in the form of whole fish (with heads and gills on, gutted, weighing more than 1,2 kg each or with heads off, gilled and gutted, weighing more than 1 kg each), or in the form of fillets (weighing over 0,4 kg each), originating in Norway, currently classifiable within CN codes 0302 11 20 , 0303 21 20 , 0304 19 15 and 0304 29 15 , initiated pursuant to Article 11(3) of Council Regulation (EC) No 384/96, is hereby terminated and the measures in force on imports originating in Norway repealed.
+This Regulation shall enter into force on the day following its publication in the Official Journal of the European Union.
+This Regulation shall be binding in its entirety and directly applicable in all Member States.
