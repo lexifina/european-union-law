@@ -1,0 +1,2 @@
+# Sole article
+The Commission shall initiate an investigation in order to establish whether the national legislation of the Democratic Socialist Republic of Sri Lanka incorporating the International Covenant on Civil and Political Rights, the Convention against Torture and other Cruel, Inhuman or Degrading Treatment or Punishment and the Convention on the Rights of the Child is effectively implemented.
