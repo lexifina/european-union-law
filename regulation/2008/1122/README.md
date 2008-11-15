@@ -1,0 +1,6 @@
+# Commission Regulation (EC) No 1122/2008 of 12 November 2008 establishing a prohibition of fishing for saithe in IIIa and IV; EC waters of IIa, IIIb, IIIc and IIId by vessels flying the flag of Poland
+
+Regulation 2008/1122 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1122>
+
+In force from 2008-11-15 to 2008-12-31, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2008-12-31 regulation-2008-1122`.
