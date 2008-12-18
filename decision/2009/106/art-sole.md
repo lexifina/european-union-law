@@ -1,0 +1,6 @@
+# Sole article
+The anti-dumping proceeding concerning imports of certain hot-dipped metallic-coated iron or steel flat-rolled products i.e.:
+- flat-rolled products of iron or non-alloy steel, plated or coated with zinc and/or with aluminium (excluding electrolytically plated or coated with zinc) normally declared within CN codes 7210 41 00 , 7210 49 00 , 7210 61 00 , 7210 69 00 , 7212 30 00 , 7212 50 61 and 7212 50 69 ,
+- flat-rolled products of alloy steel, of a width of 600 mm or more, plated or coated with zinc and/or aluminium (excluding of stainless steel, of silicon-electrical steel, of products not further worked than hot-rolled or cold-rolled (cold-reduced) and of products electrolytically plated or coated with zinc) normally declared within CN codes 7225 92 00 and ex 7225 99 00 , and
+- flat-rolled products of alloy steel, of a width of less than 600 mm, plated or coated with zinc and/or aluminium (excluding of stainless steel, of silicon-electrical steel, of high-speed steel, of products not further worked than hot-rolled or cold-rolled (cold-reduced) and of products electrolytically plated or coated with zinc) normally declared within CN codes 7226 99 30 and ex 7226 99 70 ,
+originating in the People's Republic of China, is hereby terminated.
