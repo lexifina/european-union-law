@@ -1,0 +1,2 @@
+# Sole article
+The position of the European Community in the ECAA Joint Committee set up by Article 18 of the Multilateral Agreement between the European Community and its Member States, Albania, Bosnia and Herzegovina, Bulgaria, Croatia, the former Yugoslav Republic of Macedonia, Iceland, Montenegro, Norway, Romania, Serbia and the United Nations Interim Administration Mission in Kosovo on the establishment of a European Common Aviation Area, with regard to the amendment of Annex I to the Agreement, shall be based on the Annex to this Decision.
