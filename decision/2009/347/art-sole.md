@@ -1,0 +1,2 @@
+# Sole article
+The position to be adopted by the European Community for a decision by the Management Entities under the Agreement between the Government of the United States of America and the European Community on the coordination of energy-efficiency labelling programmes for office equipment on revising the imaging equipment specifications in Annex C, part VII, to the Agreement shall be based on the attached draft decision.
