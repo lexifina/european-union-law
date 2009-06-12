@@ -1,0 +1,5 @@
+1. The communication of the document relating to members of the family after the start of the period of unemployment for which benefit is payable shall not have the effect of postponing the starting of the acquisition of entitlement to unemployment benefit at the increased rate for dependent members of the family, which shall be determined in accordance with the legislation of the competent State.
+2. Where the institution communicating the document referred to in paragraph 1 is not in a position to certify that the members of the family are not taken into consideration for the calculation of unemployment benefits due to another person under the legislation of the Member State in whose territory they reside, the person concerned shall be allowed to supplement the said document by a declaration to that effect.
+3. This Decision shall be published in the Official Journal of the European Union. It shall apply from the date of entry into force of Regulation (EC) No 987/2009.
+The Chair of the Administrative Commission
+Gabriela PIKOROVÁ
