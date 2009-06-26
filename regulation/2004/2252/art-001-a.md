@@ -1,0 +1,3 @@
+# Article 1a
+1. The biometric identifiers shall be taken by qualified and duly authorised staff of the national authorities responsible for issuing passports and travel documents.
+2. Member States shall collect biometric identifiers from the applicant in accordance with the safeguards laid down in the Council of Europe's Convention for the Protection of Human Rights and Fundamental Freedoms and in the United Nations Convention on the Rights of the Child. Member States shall ensure that appropriate procedures guaranteeing the dignity of the person concerned are in place in the event of there being difficulties in enrolling.
