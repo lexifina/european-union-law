@@ -1,0 +1,5 @@
+# Article 9b
+General provisions on security
+1. The Contracting Parties shall introduce and apply to goods entering or leaving their customs territories the customs security measures defined in this Chapter ensuring thus an equivalent level of security at their external borders.
+2. The Contracting Parties shall waive the application of the customs security measures defined in this Chapter where goods are carried between their respective customs territories.
+3. Before concluding any agreement with a third country in the area covered by this Chapter, the Contracting Parties shall consult each other in order to ensure the compatibility with the provisions of this Chapter, particularly where that agreement contains provisions that are derogating from the customs security measures referred to in this Chapter. Each Contracting Party shall ensure that agreements with third countries do not create rights and obligations for another Contracting Party unless the EEA Joint Committee decides otherwise.
