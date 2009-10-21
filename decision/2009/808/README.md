@@ -1,0 +1,6 @@
+# 2009/808/EC: Council Decision of 21 October 2009 appointing two Greek members of the Committee of the Regions
+
+Decision 2009/808 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009D0808>
+
+In force from 2009-10-21 to 2010-01-25, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2010-01-25 decision-2009-808`.
