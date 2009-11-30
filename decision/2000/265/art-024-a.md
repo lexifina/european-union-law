@@ -1,0 +1,2 @@
+# Article 24a
+An internal auditor shall verify the proper operation of the budgetary implementation systems and procedures set out in this Regulation. By analogy, the internal auditor shall benefit from all the powers, shall perform all the tasks, and shall be subject to all the rules provided for in Council Regulation (EC, Euratom) No 1605/2002 of 25 June 2002 on the Financial Regulation applicable to the general budget of the European Communities, in particular in Part I, Title IV, Chapter 8 thereof.
