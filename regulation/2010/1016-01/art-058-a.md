@@ -1,0 +1,3 @@
+# Article 58a
+The accounting officer shall keep a list of amounts due to be recovered, in which Europol's entitlements are grouped according to the date of issue of the recovery order. He/she shall also indicate decisions to waive or partially waive recovery of established amounts. The list shall be added to Europol's report on budgetary and financial management.
+Europol shall establish a list of Europol's entitlements stating the names of the debtors and the amount of the debt, where the debtor has been ordered to pay by a Court decision that has the force of res judicata and where no or no significant payment has been made for one year following its pronouncement. The list shall be published, taking account of the relevant legislation on data protection.
