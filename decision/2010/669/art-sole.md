@@ -1,0 +1,2 @@
+# Sole article
+The position to be taken by the European Union in the Joint CARIFORUM-EU Council established by the Economic Partnership Agreement between the CARIFORUM States, of the one part, and the European Community and its Member States, of the other part, with regard to the amendment of Annex IV to the Agreement shall be based on the draft decision of the Joint CARIFORUM-EU Council attached to this Decision. However, formal changes to that draft decision not affecting its substance may be agreed without requiring this Decision to be amended.
