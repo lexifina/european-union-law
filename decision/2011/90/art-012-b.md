@@ -1,0 +1,4 @@
+# Article 12b
+Adoption of the Community acquis
+1. The Principality of Andorra shall adopt the customs security measures applied by the Union. 'Customs security measures' shall mean the provisions concerning the declaration of goods prior to their entry to and exit from the customs territory, authorised economic operators, and customs security checks and security-related risk management, which are applicable in line with the relevant customs legislation in force at any time in the Union. The Joint Committee referred to in Article 17 shall draw up a detailed list of the provisions concerned.
+2. Notwithstanding their exclusion from the customs union between the Union and the Principality of Andorra pursuant to Article 2, the customs security measures shall also apply to the agricultural products covered by Chapters 1 to 24 of the Harmonised System.

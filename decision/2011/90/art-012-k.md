@@ -1,0 +1,8 @@
+# Article 12k
+Rebalancing measures
+1. A Contracting Party may, after consultations within the Joint Committee, take appropriate rebalancing measures, including suspension of the provisions of Title IIA, if it finds that the other Party is not adhering to its conditions or if the equivalence of the Contracting Parties' customs security measures is no longer assured.
+Where any delay could jeopardise the effectiveness of customs security measures, provisional protective measures may be taken, without prior consultation, provided that consultations are held immediately after their adoption.
+2. If the equivalence of the Contracting Parties' customs security measures is no longer assured because the new legislation provided for in Article 12i has not been adopted by the Principality of Andorra, the Union may suspend the application of Title IIA, unless the Joint Committee, having considered how to continue its application, decides otherwise.
+3. The scope and duration of such measures shall be limited to what is necessary in order to remedy the situation and to secure a fair balance of rights and obligations under this Title. A Contracting Party may ask the Joint Committee to hold consultations about the proportionality of those measures. If the Joint Committee is unable to settle the dispute, it may, where appropriate, decide to submit it to arbitration in accordance with Article 18(2). No question of interpretation of the relevant provisions of Union law may be resolved within this framework.
+CHAPTER III
+Miscellaneous provisions concerning the arrangement relating to customs security measures
