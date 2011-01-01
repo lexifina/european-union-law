@@ -1,0 +1,5 @@
+# Article 12d
+Place for lodging the declaration prior to entry and exit of goods
+1. The declaration prior to entry of goods shall be lodged with the competent authority of the Contracting Party into whose customs territory the goods are brought from third countries. That authority shall carry out a risk analysis based on data contained in the declaration and any customs security controls deemed necessary, including cases where goods are destined for the other Contracting Party.
+2. The declaration prior to exit of goods shall be lodged with the competent authority of the Contracting Party in whose customs territory the formalities for exportation or, where appropriate, exit to third countries are carried out. That competent authority shall carry out a risk analysis based on the data in that declaration together with the customs security controls deemed necessary.
+3. When goods destined for a third country leave the customs territory of a Contracting Party through the customs territory of the other Contracting Party, the declaration prior to the exit of the goods shall be lodged only with the competent authorities of the second Contracting Party.
