@@ -1,0 +1,3 @@
+# Article 28a
+Early retirement
+For the measure provided for in Article 23 of Regulation (EC) No 1698/2005, Member States shall verify compliance with the requirements in Article 23(2)(b) and in Article 23(3) of that Regulation after transfer of the farm. Member States may dispense with on-the-spot checks after the first payment of support, provided that administrative checks, including appropriate cross-checks, in particular with the information contained in the electronic database referred to in Article 16 of Regulation (EC) No 73/2009, provide the necessary assurance of the legality and regularity of payments.

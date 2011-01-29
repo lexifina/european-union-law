@@ -1,0 +1,4 @@
+# Article 28g
+Subsidies on interest rates
+In the case of expenditure incurred under Article 49 of Regulation (EC) No 1974/2006, administrative checks and on-the-spot checks shall be carried out with reference to the beneficiary and depending on the realisation of the operation concerned. The risk analysis in accordance with Article 25(3)(b) of this Regulation shall cover, at least once, the operation concerned on the basis of the discounted value of the subsidy.
+Furthermore, the Member States shall ensure, via administrative checks and, if necessary, via in-situ visits to the intermediate financial institutions and at the beneficiary, that the payments to the intermediate financial institutions are in conformity with Union legislation and with the agreement concluded between the Member State's paying agency and the intermediate financial institution as laid down in Article 49 of Regulation (EC) No 1974/2006.
