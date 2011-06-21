@@ -1,0 +1,11 @@
+# Article 1b
+1. It shall be prohibited:
+(a) to provide, directly or indirectly, technical assistance related to the goods and technology listed in the Common Military List of the European Union () ('Common Military List'), or related to the provision, manufacture, maintenance and use of goods included in that list, to any person, entity or body in Belarus or for use in Belarus;
+(b) to provide, directly or indirectly, technical assistance or brokering services related to equipment which might be used for internal repression as listed in Annex III, to any person, entity or body in Belarus or for use in Belarus;
+(c) to provide, directly or indirectly, financing or financial assistance related to the goods and technology listed in the Common Military List or in Annex III, including in particular grants, loans and export credit insurance, for any sale, supply, transfer or export of such items, or for any provision of related technical assistance to any person, entity or body in Belarus or for use in Belarus;
+(d) to participate, knowingly and intentionally, in activities the object or effect of which is to circumvent the prohibitions referred to in points (a) to (c).
+2. By way of derogation from paragraph 1, the prohibitions referred to therein shall not apply to:
+(a) non-lethal military equipment, or equipment which might be used for internal repression, intended solely for humanitarian purposes or protective use or for institution building programmes of the UN and the Union, or for EU or UN crisis management operations; or
+(b) non-combat vehicles fitted with materials to provide ballistic protection, intended solely for the protective use of personnel of the Union and its Member States in Belarus,
+provided that the provision thereof has first been approved by the competent authority of a Member State, as identified on the websites listed in Annex II.
+3. Paragraph 1 shall not apply to protective clothing, including flak jackets and military helmets, temporarily exported to Belarus by UN personnel, personnel of the Union or its Member States, representatives of the media or humanitarian and development workers and associated persons exclusively for their personal use.
