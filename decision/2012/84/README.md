@@ -1,0 +1,6 @@
+# 2012/84/EU: Commission Implementing Decision of 10 February 2012 authorising the placing on the market of products containing, consisting of, or produced from genetically modified soybean 356043 (DP-356Ø43-5) pursuant to Regulation (EC) No 1829/2003 of the European Parliament and of the Council (notified under document C(2012) 702) Text with EEA relevance
+
+Decision 2012/84 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012D0084>
+
+In force from 2012-02-13 to 2022-02-12, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2022-02-12 decision-2012-84`.
