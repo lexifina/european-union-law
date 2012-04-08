@@ -1,0 +1,3 @@
+# Article 8a
+1. By 16 January 2009, the European Aviation Safety Agency shall conclude a scientific and medical evaluation of the provisions of Subpart Q and, where relevant, of Subpart O of Annex III.
+2. Without prejudice to Article 7 of Regulation (EC) No 1592/2002 of the European Parliament and of the Council of 15 July 2002 on common rules in the field of civil aviation and establishing a European Aviation Safety Agency ( ), the European Aviation Safety Agency shall assist the Commission in the preparation of proposals for the modification of the applicable technical provisions of Subpart O and Subpart Q of Annex III.
