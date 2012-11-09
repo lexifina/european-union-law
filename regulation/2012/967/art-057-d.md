@@ -1,0 +1,3 @@
+# Article 57d
+When a taxable person informs the Member State of identification that he intends to make use of one of the special schemes, that special scheme shall apply as from the first day of the following calendar quarter.
+However, where the first supply of services to be covered by that special scheme takes place before the date referred to in the first paragraph, the special scheme shall apply as from the date of that first supply, provided the taxable person informs the Member State of identification of the commencement of his activities to be covered by the scheme no later than the tenth day of the month following that first supply.
