@@ -1,0 +1,3 @@
+# Article 6a
+The Commission may make amendments which are necessary in the light of the progress of technical knowledge and in the light of new scientific evidence to the requirements of Annex I.B.2 and Annex I.C.1, excluding direct or indirect modifications to exhaust or noise emission values and to the Froude and P/D ratio values. Such amendments may include reference fuels and the standards to be used for exhaust and noise emissions testing.
+Those measures, designed to amend non-essential elements of this Directive, shall be adopted in accordance with the regulatory procedure with scrutiny referred to in Article 6b(2).
