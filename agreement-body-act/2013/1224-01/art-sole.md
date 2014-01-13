@@ -1,0 +1,2 @@
+# Sole article
+The Association Council recommends that the Parties implement the EU-Morocco ENP Action Plan implementing the advanced status (2013-2017) (), in so far as implementation is directed towards attainment of the objectives of the Euro-Mediterranean Agreement establishing an association between the European Communities and their Member States, of the one part, and the Kingdom of Morocco, of the other part.
