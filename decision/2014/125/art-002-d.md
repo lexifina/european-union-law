@@ -1,0 +1,3 @@
+# Article 2d
+1. Where the United Nations Security Council or the Committee designates a person or entity, the Council shall include that person or entity in the Annex. The Council shall communicate its decision, including the grounds for listing that person or entity, to the person or entity concerned, either directly, if the address is known, or through the publication of a notice, providing that person or entity with an opportunity to present observations.
+2. Where observations are submitted, or where substantial new evidence is presented, the Council shall review its decision and inform the person or entity accordingly.
