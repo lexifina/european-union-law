@@ -1,0 +1,10 @@
+# Article 1a
+1. From 1 May 2015, Member States shall notify the Commission, no later than the 25th of each month, of the total quantity of raw cow's milk delivered in the preceding month to first purchasers established in their territory, pursuant to Article 151 of Regulation (EU) No 1308/2013. The total quantity of cow's raw milk delivered shall be expressed in kilograms and refer to milk at real fat content.
+2. Member States shall take appropriate measures to ensure that all the first purchasers established in their territory declare to the competent national authority the quantity of raw cow's milk that has been delivered to them each month in a timely and accurate manner, so as to comply with the deadline set in paragraph 1.'
+(3) In point (b) of Article 2(3), the words 'if available' are deleted.
+(4) In Article 4, the reference to part K is replaced by a reference to part J.
+(5) Article 8 is replaced by the following:
+'Article 8
+1. The notifications referred to in this Regulation shall be made in accordance with Commission Regulation (EC) No 792/2009 ().
+2. By way of derogation from paragraph 1, until 31 December 2014, the notifications referred to in Articles 2, 4 and 6 shall be made by the Member States by electronic means using the methods made available to them by the Commission. The form and content of the notifications shall be defined on the basis of models or methods made available to the competent authorities by the Commission. Those models and methods shall be adapted and updated after the Committee referred to in Article 229 of Regulation (EU) No 1308/2013 and the competent authorities concerned, as appropriate, have been informed.
+() Commission Regulation (EC) No 792/2009 of 31 August 2009 laying down detailed rules for the Member States' notification to the Commission of information and documents in implementation of the common organisation of the markets, the direct payments' regime, the promotion of agricultural products and the regimes applicable to the outermost regions and the smaller Aegean islands (OJ L 228, 1.9.2009, p. 3).' '
