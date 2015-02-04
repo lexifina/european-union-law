@@ -1,0 +1,11 @@
+# Article 4c
+Specific time limits for sanctions imposed by the ECB in the exercise of its supervisory tasks
+1. By way of derogation from Article 4, the right to take a decision to impose a sanction in case of a breach of an ECB decision or regulation relating to its supervisory tasks, shall expire five years after the infringement occurred or, in the case of a continued infringement, five years after the infringement ceased.
+2. Any action taken by the ECB for the purposes of the investigation or proceedings with respect to an infringement shall cause the time limit laid down in paragraph 1 to be interrupted. The limitation period shall be interrupted with effect from the date on which the action is notified to the supervised entity concerned. Each interruption shall cause the time limit to recommence. However, the time limit shall not exceed a period of 10 years after the infringement occurred or, in the case of a continued infringement, 10 years after the infringement ceased.
+3. The time limits described in the preceding paragraphs can be extended if:
+(a) a decision of the Governing Council is subject to review before the Administrative Board of Review or appeal proceedings before the Court of Justice of the European Union; or
+(b) criminal proceedings are pending against the concerned undertaking in connection with the same facts. In such a case, the time limits described in the previous paragraphs shall be extended for the period of time it takes for the Administrative Board of Review or the Court of Justice to review the decision or until conclusion of the criminal proceedings against the concerned undertaking.
+4. The right of the ECB to enforce a decision to impose a sanction shall expire five years after such decision has been taken. Any action of the ECB designed to enforce payment or payment terms and conditions under the imposed sanction shall cause the limitation period for the enforcement to be interrupted.
+5. The limitation period for the enforcement of sanctions shall be suspended:
+(a) until the deadline for payment of the imposed sanction has passed;
+(b) if enforcement of payment of the imposed sanction is suspended pursuant to a decision of the Governing Council or of the Court of Justice.
