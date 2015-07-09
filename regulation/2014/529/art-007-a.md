@@ -1,0 +1,17 @@
+# Article 7a
+Material extensions and changes to the IMA
+1. Extensions and changes to the IMA shall be considered material, if they fulfil any of the following conditions:
+(a) they fall under any of the extensions described in Annex III, Part I, Section 1;
+(b) they fall under any changes described in Annex III, Part II, Section 1;
+(c) they result in a change in absolute value of 1 % or more, computed for the first business day of the testing of the impact of the extension or change, of one of the relevant risk numbers referred to in Article 364(1)(a)(i), or Article 364(1)(b)(i), or Article 364(2)(b)(i) or Article 364(3)(a) of Regulation (EU) No 575/2013, and associated with the scope of application of the relevant IMA model to which the risk number refers, and result in either of the following:
+(i) in a change of 5 % or more of the sum of the risk numbers referred to in Article 364(1)(a)(i), Article 364(1)(b)(i), scaled up by the multiplication factors (mc) and (ms) respectively according to Article 366 of Regulation (EU) No 575/2013, Article 364(2)(b)(i) and Article 364(3)(a) of Regulation (EU) No 575/2013, and the own funds requirements according to Chapter 2, 3 and 4 of Title IV of that Regulation, as applicable, computed at the level of the EU parent institution or, in the case of an institution which is neither a parent institution nor a subsidiary, at the level of that institution;
+(ii) in a change of 10 % or more of one or more of the relevant risk numbers referred to in Article 364(1)(a)(i), or Article 364(1)(b)(i), or Article 364(2)(b)(i) or Article 364(3)(a) of Regulation (EU) No 575/2013, and associated with the scope of application of the relevant IMA model to which the risk number refers.
+2. For the purposes of paragraph (1)(c)(i), and in accordance with Article 3(2), the impact of any extension or change shall be assessed as the highest absolute value over the period referred to in paragraph 4 of this Article of a ratio calculated as follows:
+(a) in numerator, the difference between the sum referred to in paragraph (1)(c)(i) with and without the extension or change;
+(b) in the denominator, the sum referred to in paragraph (1)(c)(i) without the extension or change.
+3. For the purposes of paragraph (1)(c)(ii), and in accordance with Article 3(2), the impact of any extension or change shall be assessed as the highest absolute value over the period referred to in paragraph 4 of this Article of a ratio calculated as follows:
+(a) in the numerator, the difference between the risk number referred to in Article 364(1)(a)(i), Article 364(1)(b)(i), Article 364(2)(b)(i) or Article 364(3)(a) of Regulation (EU) No 575/2013 with and without the extension or change;
+(b) in the denominator, the risk number referred to, respectively, in Article 364(1)(a)(i), or Article 364(1)(b)(i), or Article 364(2)(b)(i) or Article 364(3)(a) without the extension or change.
+4. For the purposes of paragraph (1)(c)(i) and (1)(c)(ii) the ratios referred to in paragraphs 2 and 3 shall be calculated for a period the duration of which is the shortest between the following points (a) and (b):
+(a) 15 consecutive business days starting from the first business day of the testing of the impact of the extension or change;
+(b) until such day where a daily calculation of either one of the ratios referred to in paragraphs 2 and 3 results in an impact equal or greater than the percentages referred to in either paragraph (1)(c)(i) or paragraph (1)(c)(ii), respectively.
