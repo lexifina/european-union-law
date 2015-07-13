@@ -1,0 +1,10 @@
+# Article 73g
+Clearing Processes
+1. Within 6 months of the closure of the ESD Compliance Account for 2020 in accordance with Article 31, the central administrator shall calculate a clearing value for each Member State by subtracting net transfers of AEAs from net acquisitions of AEAs between Member States over the period 2013-2020.
+2. Where a Member State has a negative clearing value pursuant to paragraph 1, the relevant national administrator shall transfer a number of AAUs equal to the clearing value from their ESD AAU Deposit Account to the ESD Central Clearing Account.
+3. Where a Member State has a positive clearing value pursuant to paragraph 1 and after the completion of all transfers pursuant to paragraph 2, the central administrator shall transfer a number of AAUs equal to the clearing value to a Party holding Account of the relevant Member State.
+4. Before performing the transfer referred to in paragraph 2 of this Article, the relevant national administrator shall first transfer a number of AAUs required to satisfy the share of proceeds applied to first international transfers of AAUs in accordance with Article 10(1) of Regulation (EU) No 525/2013.
+() Regulation (EU) No 525/2013 of the European Parliament and of the Council of 21 May 2013 on a mechanism for monitoring and reporting greenhouse gas emissions and for reporting other information at national and Union level relevant to climate change and repealing Decision No 280/2004/EC (OJ L 165, 18.6.2013, p. 13).'
+() Council Decision (EU) 2015/1339 of 13 July 2015 on the conclusion, on behalf of the European Union, of the Doha Amendment to the Kyoto Protocol to the United Nations Framework Convention on Climate Change and the joint fulfilment of commitments thereunder (OJ L 207, 4.8.2015, p. 1).'
+() Commission Decision 2010/634/EU of 22 October 2010 adjusting the Union-wide quantity of allowances to be issued under the Union Scheme for 2013 and repealing Decision 2010/384/EU (OJ L 279, 23.10.2010, p. 34).' '
+(3) Annex I is amended as set out in the Annex to this Regulation.
