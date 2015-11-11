@@ -1,0 +1,2 @@
+# Article 9a
+Where marine organisms of a species subject to the landing obligation are caught in excess of permitted percentages or quantities specified in Article 4(1) to (6), Article 5(2), Article 6(2), Article 7 and Article 8 of this Regulation, Article 15 of Regulation (EU) No 1380/2013 shall apply. Those unintended catches shall be landed and counted against quotas. Such unintended catches shall not be deemed to represent a breach of the permitted percentages of the catch composition specified in those Articles.
