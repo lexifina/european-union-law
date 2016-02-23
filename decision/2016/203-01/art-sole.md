@@ -1,0 +1,2 @@
+# Sole article
+The European Heritage label is awarded to the Neanderthal prehistoric site and Krapina Museum (Croatia), the Olomouc Premyslid Castle and Archdiocesan Museum (Czech Republic), the Sagres promontory (Portugal), the Imperial Palace (Austria), the Historic Ensemble of the University of Tartu (Estonia), the Franz Liszt Academy of Music (Hungary), Mundaneum (Belgium), the World War I Eastern Front Cemetery No 123 (Poland) and the European District of Strasbourg (France).
