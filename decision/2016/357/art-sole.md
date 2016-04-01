@@ -1,0 +1,2 @@
+# Sole article
+The position to be adopted by the European Union in the EU-the former Yugoslav Republic of Macedonia Stabilisation and Association Council on the participation of the former Yugoslav Republic of Macedonia as an observer in the European Union Agency for Fundamental Rights' work and the respective modalities thereof shall be based on the draft Decision of the EU-the former Yugoslav Republic of Macedonia Stabilisation and Association Council attached to this Decision.
