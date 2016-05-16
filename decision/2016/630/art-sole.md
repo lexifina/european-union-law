@@ -1,0 +1,3 @@
+# Sole article
+1. The position to be taken on behalf of the European Union within the Joint Readmission Committee set up by Article 19 of the Agreement between the European Community and the Russian Federation on readmission, regarding the adoption of the recommendation with regard to readmission applications requiring the arrangement of interviews, shall be based on the draft Joint Readmission Committee recommendation attached to this Decision.
+2. Minor technical corrections to the draft Joint Readmission Committee recommendation may be agreed to by the representatives of the Union in the Joint Committee without further decision of the Council.
