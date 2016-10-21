@@ -1,0 +1,3 @@
+# Sole article
+Under the Agreement between the Government of the United States of America and the European Union on the coordination of energy-efficiency labelling programmes for office equipment, a decision on revising the specifications provided in Annex C to that Agreement is to be taken by the management entities. The position to be adopted by the European Union with regard to this decision on the specifications for displays in Annex C to the Agreement shall be based on the attached draft decision.
+This Decision shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union.
