@@ -1,0 +1,5 @@
+# Article 6a
+Evaluation and decision on applications under the simplified procedure
+1. By way of derogation from Article 26(3) and (4) of Regulation (EU) No 528/2012, the receiving competent authority shall decide whether to grant or refuse authorisation of a same product in accordance with Article 25 of that Regulation within 60 days from the acceptance of the application in accordance with Article 4a(2) of this Regulation, or, where applicable, from the subsequent date of adoption of the corresponding decision concerning the related reference product.
+2. The evaluation shall include a check that the information indicated in Article 2 has been submitted and that the proposed differences between the same product and the related reference product concern merely information which can be the subject of an administrative change in accordance with Implementing Regulation (EU) No 354/2013.
+3. Where the product authorised through this procedure is intended to be made available on the market of other Member States, Article 27 of Regulation (EU) No 528/2012 shall apply.
