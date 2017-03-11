@@ -1,0 +1,6 @@
+# Commission Implementing Regulation (EU) 2017/423 of 9 March 2017 re-imposing a definitive anti-dumping duty and collecting definitively the provisional duty imposed on imports of certain footwear with uppers of leather originating in the People's Republic of China and Vietnam and produced by Fujian Viscap Shoes Co. Ltd, Vietnam Ching Luh Shoes Co. Ltd, Vinh Thong Producing-Trading-Service Co. Ltd, Qingdao Tae Kwang Shoes Co. Ltd, Maystar Footwear Co. Ltd, Lien Phat Company Ltd, Qingdao Sewon Shoes Co. Ltd, Panyu Pegasus Footwear Co. Ltd, PanYu Leader Footwear Corporation, Panyu Hsieh Da Rubber Co. Ltd, An Loc Joint Stock Company, Qingdao Changshin Shoes Company Limited, Chang Shin Vietnam Co. Ltd, Samyang Vietnam Co. Ltd, Qingdao Samho Shoes Co. Ltd, Min Yuan, Chau Giang Company Limited, Foshan Shunde Fong Ben Footwear Industrial Co. Ltd and Dongguan Texas Shoes Limited Co. implementing the judgment of the Court of Justice in Joined Cases C-659/13 and C-34/14
+
+Regulation 2017/423 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0423>
+
+In force from 2017-03-11 to 2022-03-11, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2022-03-11 regulation-2017-423`.
