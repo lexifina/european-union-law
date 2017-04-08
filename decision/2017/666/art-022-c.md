@@ -1,0 +1,6 @@
+# Article 22c
+1. The provision of computer and related services to the DPRK by nationals of Member States or from the territories of Member States shall be prohibited, whether or not the services originate in the territories of the Member States.
+2. Paragraph 1 shall not apply with respect to computer and related services provided exclusively for the use of a diplomatic or consular mission or an international organisation that enjoys immunities in accordance with international law.
+3. Paragraph 1 shall not apply with respect to computer and related services provided exclusively for development purposes that directly address the needs of the civilian population or the promotion of denuclearisation by public bodies or by legal persons, entities or bodies that receive public funding from the Union or from Member States.
+4. In cases not covered by paragraph 3, and by way of derogation from paragraph 1, Member States may grant an authorisation for the provision of computer and related services provided exclusively for development purposes that directly address the need of the civilian population or the promotion of denuclearisation.
+5. The Union shall take the necessary measures to determine the relevant services to be covered by paragraph 1.
