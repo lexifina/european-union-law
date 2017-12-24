@@ -1,0 +1,9 @@
+# Article 5a
+Rail rolling stock
+1. With a view to launching a competitive tendering procedure, competent authorities shall assess whether measures are necessary to ensure effective and non-discriminatory access to suitable rolling stock. This assessment shall take into account the presence of rolling-stock leasing companies, or of other market actors providing for the leasing of rolling stock, in the relevant market. The assessment report shall be made publicly available.
+2. Competent authorities may decide, in accordance with national law and in compliance with State aid rules, to take appropriate measures to ensure effective and non-discriminatory access to suitable rolling stock. Such measures may include:
+(a) the acquisition by the competent authority of the rolling stock used for the execution of the public service contract with a view to making it available to the selected public service operator at market price or as part of the public service contract pursuant to Article 4(1)(b), Article 6 and, if applicable, to the Annex;
+(b) the provision by the competent authority of a guarantee for the financing of the rolling stock used for the execution of the public service contract at market price or as part of the public service contract pursuant to Article 4(1)(b), Article 6 and, if applicable, to the Annex, including a guarantee covering the residual value risk;
+(c) a commitment by the competent authority in the public service contract to take over the rolling stock at predefined financial conditions at the end of the contract at market price; or
+(d) cooperation with other competent authorities in order to create a larger pool of rolling stock.
+3. If the rolling stock is made available to a new public transport operator, the competent authority shall include in the tender documents any available information about the cost of maintenance of the rolling stock and about its physical condition.
