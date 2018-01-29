@@ -1,0 +1,2 @@
+# Sole article
+The position to be adopted on behalf of the European Union within the EU-Serbia Stabilisation and Association Council on the participation of Serbia as an observer in the European Union Agency for Fundamental Rights' work and the respective modalities thereof, within the framework of Regulation (EC) No 168/2007, shall be based on the draft Decision of the EU-Serbia Stabilisation and Association Council attached to this Decision.
