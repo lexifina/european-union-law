@@ -1,0 +1,6 @@
+# Commission Implementing Regulation (EU) 2018/701 of 8 May 2018 derogating from Implementing Regulation (EU) No 809/2014 as regards the final date of submission of the single application, aid applications or payment claims, the final date for notification of amendments to the single application or payment claim and the final date for applications for allocation of payment entitlements or the increase of the value of payment entitlements under the basic payment scheme for the year 2018
+
+Regulation 2018/701 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0701>
+
+In force from 2018-05-14 to 2018-12-31, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2018-12-31 regulation-2018-701`.
