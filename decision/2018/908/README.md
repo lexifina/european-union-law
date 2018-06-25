@@ -1,0 +1,6 @@
+# Council Decision (CFSP) 2018/908 of 25 June 2018 extending the mandate of the European Union Special Representative in Bosnia and Herzegovina
+
+Decision 2018/908 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018D0908>
+
+In force from 2018-06-25 to 2019-08-31, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2019-08-31 decision-2018-908`.
