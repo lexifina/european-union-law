@@ -1,0 +1,6 @@
+# Council Decision (CFSP) 2018/1006 of 16 July 2018 concerning restrictive measures in view of the situation in the Republic of Maldives
+
+Decision 2018/1006 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018D1006>
+
+In force from 2018-07-17 to 2019-06-18, as the Publications Office records it. The source names as ending it: 32019D0993. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2019-06-18 decision-2018-1006`.
