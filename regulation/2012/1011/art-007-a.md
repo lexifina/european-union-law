@@ -1,0 +1,3 @@
+# Article 7a
+Mergers, divisions and reorganisations
+In the event of a merger, division or reorganisation that might affect the fulfilment of statistical obligations, the reporting agents concerned shall inform the relevant NCB, or, where group data is reported to the ECB pursuant to Article 3a(5), the ECB, directly or via the relevant NCA in accordance with the cooperation arrangements, once the intention to implement such operation has become public and in due time before it takes effect, of the procedures that are planned in order to fulfil the statistical reporting requirements set out in this Regulation.
