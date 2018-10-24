@@ -1,0 +1,7 @@
+1. Following the general principle of the social security coordination rules in Regulation (EC) No 883/2004 and Article 2(4) of Regulation (EC) No 987/2009, whereby a message is considered delivered when it reaches the competent institution or the liaison body of the destination Member State, in the electronic exchanges the corresponding concept where a message is considered delivered is defined as the endpoint of the ebMS AS4 electronic data transport protocol in EESSI.
+2. A message is considered legally delivered in EESSI on the date of the acknowledgement generated at the ebMS endpoint confirming the delivery of that message.
+3. Member States shall ensure that messages delivered to their national Access Point are extracted and delivered to the endpoint of the EESSI message exchange at least once every 24 hours and that the acknowledgement about delivery or failure of delivery of the message is generated at the ebMS endpoint, no later than the day after the date when the message was sent.
+4. The Member States must ensure that in case of doubt about the date of delivery of a message, the clerks will be able to consult the date of acknowledgment or failure of delivery of the message at the ebMS endpoint of the receiving Member State. The Administrative Commission will define the details of this consultation procedure.
+5. This decision shall be published in the Official Journal of the European Union. It shall apply from the twentieth day following that of its publication.
+The Chair of the Administrative Commission
+Agne NETTAN-SEPP
