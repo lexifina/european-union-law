@@ -1,0 +1,3 @@
+# Sole article
+The product specification referred to in Article 50(2)(b) of Regulation (EU) No 1151/2012 for the names 'Ziegen-Heumilch'/'Goat's Haymilk'/'Latte fieno di capra'/'Lait de foin de chèvre'/'Leche de heno de cabra' (TSG) is contained in the Annex to this Decision.
+In accordance with Article 51 of Regulation (EU) No 1151/2012, the publication of this Decision shall confer the right to oppose to the registration of the name referred to in the first paragraph of this Article within three months from the date of publication of this decision in the Official Journal of the European Union.
