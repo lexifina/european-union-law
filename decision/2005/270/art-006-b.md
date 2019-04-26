@@ -1,0 +1,3 @@
+# Article 6b
+1. Where a Member State takes into account the amounts of wooden packaging that is repaired for reuse in the calculation of the targets laid down in point (f), point (g)(ii), point (h) and point (i)(ii) of Article 6(1) of Directive 94/62/EC, the amount of wooden packaging that is repaired for reuse shall be added to both the generated packaging waste and the recycled packaging waste.
+2. The amount of wooden packaging that is repaired for reuse shall be established on the basis of the mass of the repaired wooden packaging units that are subsequently reused and shall exclude wooden packaging or components of wooden packaging that are directed to waste treatment operations.
