@@ -1,0 +1,3 @@
+# Article 6d
+1. For the purposes of calculating and verifying attainment of the targets set in points (f) to (i) of Article 6(1), of Directive 94/62/EC, the amount of recycled metals separated from incineration bottom ash shall be the mass of metals in the metal concentrate that is separated from raw incineration bottom ash originating from packaging waste, and shall not include other materials contained in the metal concentrate such as mineral adhesions or metals that do not originate from packaging waste.
+2. The Member States shall apply the methodology laid out in Annex III for calculating the mass of recycled metals separated from incineration bottom ash.
