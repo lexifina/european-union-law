@@ -1,0 +1,7 @@
+# Article 170b
+Decision on the request that the appeal be allowed to proceed
+1. The Court of Justice shall rule as soon as possible on the request that the appeal be allowed to proceed.
+2. The decision on that request shall be taken, on a proposal from the Judge-Rapporteur and after hearing the Advocate General, by a Chamber specially established for that purpose, presided over by the Vice-President of the Court and including also the Judge-Rapporteur and the President of the Chamber of three Judges to which the Judge-Rapporteur is attached on the date on which the request is made.
+3. The decision on the request that the appeal be allowed to proceed shall take the form of a reasoned order.
+4. Where the Court of Justice decides that the appeal should be allowed to proceed, wholly or in part, having regard to the criteria set out in the third paragraph of Article 58a of the Statute, the proceedings shall continue in accordance with Articles 171 to 190a of these Rules. The order referred to in the preceding paragraph shall be served, together with the appeal, on the parties to the relevant case before the General Court and shall specify, where the appeal is to be allowed to proceed in part, the pleas in law or parts of the appeal to which the response must relate.
+5. The General Court and, if they were not parties to the proceedings before it, the Member States, the European Parliament, the Council and the European Commission shall forthwith be informed by the Registrar of the decision that the appeal should be allowed to proceed.'
