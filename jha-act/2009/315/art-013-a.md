@@ -1,0 +1,6 @@
+# Article 13a
+Reporting by the Commission and review
+1. By 29 June 2023, the Commission shall submit a report on the application of this Framework Decision to the European Parliament and to the Council. The report shall assess the extent to which the Member States have taken the necessary measures to comply with this Framework Decision, including its technical implementation.
+2. The report shall be accompanied, where appropriate, by relevant legislative proposals.
+3. The Commission shall regularly publish a report concerning the exchange of information extracted from the criminal record through ECRIS and concerning the use of ECRIS-TCN based in particular on the statistics provided by eu-LISA and the Member States in accordance with Regulation (EU) 2019/816. The report shall be published for the first time one year after the report referred to in paragraph 1 is submitted.
+4. The Commission report referred to in paragraph 3 shall cover in particular the level of exchange of information between Member States, including that relating to third-country nationals, as well as the purpose of requests and their respective number, including requests for purposes other than criminal proceedings, such as background checks and requests for information from the persons concerned on their own criminal record.
