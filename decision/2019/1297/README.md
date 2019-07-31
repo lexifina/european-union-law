@@ -1,0 +1,6 @@
+# Council Decision (CFSP) 2019/1297 of 31 July 2019 amending Decision (CFSP) 2016/2382 establishing a European Security and Defence College (ESDC)
+
+Decision 2019/1297 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019D1297>
+
+In force from 2019-07-31 to 2020-10-18, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2020-10-18 decision-2019-1297`.
