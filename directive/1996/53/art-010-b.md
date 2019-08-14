@@ -1,0 +1,5 @@
+# Article 10b
+The maximum authorised weights of alternatively fuelled or zero-emission vehicles shall be those set out in points 2.2.1, 2.2.2, 2.2.3, 2.2.4, 2.3.1, 2.3.2 and 2.4 of Annex I.
+Alternatively fuelled or zero-emission vehicles shall also comply with the maximum authorised axle weight limits set out in point 3 of Annex I.
+The additional weight required by alternatively fuelled or zero-emission vehicles shall be defined on the basis of the documentation provided by the manufacturer when the vehicle in question is approved. That additional weight shall be indicated in the official proof required in accordance with Article 6.
+The Commission shall be empowered to adopt delegated acts in accordance with Article 10h to update, for the purposes of this Directive, the list of alternative fuels referred to in Article 2 that require additional weight. It is of particular importance that the Commission follow its usual practice and carry out consultations with experts, including Member States' experts, before adopting those delegated acts.
