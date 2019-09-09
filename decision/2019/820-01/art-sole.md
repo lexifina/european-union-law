@@ -1,0 +1,3 @@
+# Sole article
+The application for approval of an amendment, which is not minor, to the product specification, referred to in the first subparagraph of Article 10(1) of Commission Implementing Regulation (EU) No 668/2014, including the amended single document and the reference to the publication of the relevant product specification, for the registered name 'Olives noires de la Vallée des Baux-de-Provence' (PDO) is contained in the Annex to this Decision.
+In accordance with Article 51 of Regulation (EU) No 1151/2012, the publication of this Decision shall confer the right to oppose to the amendment referred to in the first paragraph of this Article within three months from the date of publication of this Decision in the Official Journal of the European Union.
