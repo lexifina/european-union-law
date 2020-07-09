@@ -1,0 +1,2 @@
+# Sole article
+The Central Administrator of the European Union Transaction Log shall enter the changes to the national allocation tables of Belgium, Bulgaria, Czechia, Denmark, Germany, Estonia, Ireland, Greece, Spain, France, Croatia, Italy, Latvia, Hungary, the Netherlands, Austria, Poland, Portugal, Romania, Slovakia, Finland, Sweden and the United Kingdom set out in Annexes I to XXIII respectively into the European Union Transaction Log.
