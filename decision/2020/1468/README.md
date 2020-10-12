@@ -1,0 +1,6 @@
+# Council Decision (EU) 2020/1468 taken by common accord with the President of the Commission of 12 October 2020 appointing a Member of the European Commission
+
+Decision 2020/1468 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020D1468>
+
+In force from 2020-10-12 to 2024-10-31, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2024-10-31 decision-2020-1468`.
