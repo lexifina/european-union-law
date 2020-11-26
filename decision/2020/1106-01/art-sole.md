@@ -1,0 +1,2 @@
+# Sole article
+The central administrator of the European Union Transaction Log shall upload the revised national aviation allocation tables for aviation allowances to be allocated for free in 2020 by the Member States administering aircraft operators which have performed flights from the EU to Switzerland into the European Union Transaction Log. The revised national aviation allocation tables are set out in the Annex.
