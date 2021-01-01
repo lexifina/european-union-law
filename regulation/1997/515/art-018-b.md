@@ -1,0 +1,3 @@
+# Article 18b
+1. The Commission shall be authorised to provide training and all forms of assistance other than financial assistance for the liaison officers of third countries and of European and international organisations and agencies.
+2. The Commission may make expertise, technical or logistical assistance, training or communication activity or any other operational support available to the Member States both for the achievement of the objectives of this Regulation and in the performance of Member States' duties in the framework of the implementation of the customs cooperation provided for by Articles 29 and 30 of the Treaty on European Union.
