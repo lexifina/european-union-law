@@ -1,0 +1,2 @@
+# Article 86a
+By 2019, the Commission shall review the regulatory framework for fees payable to the Agency in relation to medicinal products for human use and veterinary medicinal products. The Commission shall put forward, as appropriate, legislative proposals with a view to update that framework. When reviewing the regulatory framework for fees payable to the Agency, the Commission shall pay attention to potential risks related to the fluctuations in the fee revenue of the Agency.
