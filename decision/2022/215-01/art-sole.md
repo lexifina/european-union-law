@@ -1,0 +1,2 @@
+# Sole article
+The central administrator shall enter the national aviation allocation tables of Belgium, Bulgaria, Czechia, Denmark, Germany, Estonia, Ireland, Greece, Spain, France, Croatia, Italy, Cyprus, Latvia, Lithuania, Luxembourg, Hungary, Malta, Netherlands, Austria, Poland, Portugal, Romania, Slovenia, Slovakia, Finland and Sweden with the final annual amounts for the free allocation of aviation emission allowances for the period from 2021 to 2023, as set out in the Annex, in the European Union Transaction Log.
