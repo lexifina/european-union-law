@@ -1,0 +1,3 @@
+# Article 7a
+Performance reviews
+The Advisory Council shall subject itself at least once every five years to an independent performance review. This review shall aim to identify best practices and shortcomings, list recommendations aiming at improving the functioning of the Advisory Council and assess its overall contribution to the objectives of the Common Fisheries Policy as set out in Regulation (EU) No 1380/2013. The results of these reviews shall be made public and, where shortcomings in the functioning of the Advisory Council are identified, shall be accompanied by an action plan setting out concrete actions and a clear timeframe for their implementation.
