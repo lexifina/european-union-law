@@ -1,0 +1,4 @@
+# Article 24a
+Transitional periods for use of traditional specialities guaranteed
+The Commission may adopt implementing acts granting a transitional period of up to five years to enable products the designation of which consists of or contains a name that contravenes Article 24(1) to continue to use the designation under which they were marketed on condition that an admissible statement of opposition under Article 49(3) or Article 51 shows that such name has been legally used on the Union market for at least five years preceding the date of the publication provided for in Article 50(2), point (b).
+Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 57(2) except where an admissible statement of opposition is lodged under Article 49(3).
