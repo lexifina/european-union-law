@@ -1,0 +1,3 @@
+# Article 8b
+Exclusion of compensation claims
+The entitlement to series of slots referred to in Article 8(2) shall not give rise to any claims for compensation in respect of any limitation, restriction or elimination thereof imposed under Community law, in particular in application of the rules of the Treaty relating to air transport. This Regulation shall not affect the powers of public authorities to require the transfer of slots between air carriers and to direct how these are allocated pursuant to national competition law or to Articles 81 or 82 of the Treaty or Council Regulation (EEC) No 4064/89 of 21 December 1989 on the control of concentrations between undertakings ( ). These transfers can only take place without monetary compensation.
