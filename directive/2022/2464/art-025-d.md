@@ -58,11 +58,9 @@ quality assurance reviews shall take place on the basis of an analysis of the ri
 '(a)
 reviewers shall have appropriate professional education and relevant experience in statutory audit and financial reporting and, where applicable, in sustainability reporting and in the assurance of sustainability reporting or in other sustainability-related services, combined with specific training on quality assurance reviews;';
 (e) the following paragraph is inserted:
-'2a.
-Member States may exempt, until 31 December 2025, persons who carry out quality assurance reviews relating to the assurance of sustainability reporting from the requirement to have relevant experience in sustainability reporting and in the assurance of sustainability reporting or in other sustainability-related services.';
+'2a. Member States may exempt, until 31 December 2025, persons who carry out quality assurance reviews relating to the assurance of sustainability reporting from the requirement to have relevant experience in sustainability reporting and in the assurance of sustainability reporting or in other sustainability-related services.';
 (20) in Article 30, paragraphs 1 and 2 are replaced by the following:
-'1.
-Member States shall ensure that there are effective systems of investigations and sanctions to detect, correct and prevent inadequate execution of the statutory audit and the assurance of sustainability reporting.
+'1. Member States shall ensure that there are effective systems of investigations and sanctions to detect, correct and prevent inadequate execution of the statutory audit and the assurance of sustainability reporting.
 2. Without prejudice to their civil liability regimes, Member States shall provide for effective, proportionate and dissuasive sanctions in respect of statutory auditors and audit firms, where statutory audits or assurance of sustainability reporting are not carried out in conformity with the provisions adopted in the implementation of this Directive, and, where applicable, with Regulation (EU) No 537/2014.
 Member States may decide not to lay down rules for administrative sanctions for infringements which are already subject to national criminal law. In that event, they shall communicate to the Commission the relevant criminal law provisions.';
 (21) in Article 30a(1), the following point is inserted:
@@ -73,8 +71,7 @@ a temporary prohibition, of up to three years' duration, banning the statutory a
 a declaration that the assurance report on sustainability reporting does not meet the requirements of Article 28a of this Directive;';
 (23) Article 32 is amended as follows:
 (a) in paragraph 3, the first subparagraph is replaced by the following:
-'3.
-The competent authority shall be governed by non-practitioners who are knowledgeable in the areas relevant to statutory audit and, where applicable, to the assurance of sustainability reporting. They shall be selected in accordance with an independent and transparent nomination procedure.';
+'3. The competent authority shall be governed by non-practitioners who are knowledgeable in the areas relevant to statutory audit and, where applicable, to the assurance of sustainability reporting. They shall be selected in accordance with an independent and transparent nomination procedure.';
 (b) in paragraph 4, point (b) is replaced by the following:
 '(b)
 the adoption of standards on professional ethics, internal quality control of audit firms, auditing and the assurance of sustainability reporting, except where those standards are adopted or approved by other Member State authorities;';
@@ -88,21 +85,18 @@ The requirements of Articles 34 and 36 as regards the statutory audit of financi
 (b) in paragraph 2, the following subparagraph is added:
 'The first subparagraph shall apply to the appointment of the statutory auditor or audit firm for the purpose of the assurance of sustainability reporting.';
 (c) paragraph 3 is replaced by the following:
-'3.
-Any contractual clause restricting the choice by the general meeting of shareholders or members of the audited entity pursuant to paragraph 1 to certain categories or lists of statutory auditors or audit firms as regards the appointment of a particular statutory auditor or audit firm to carry out the statutory audit and, where applicable, the assurance of sustainability reporting of that entity shall be prohibited. Any such existing clauses shall be null and void.
+'3. Any contractual clause restricting the choice by the general meeting of shareholders or members of the audited entity pursuant to paragraph 1 to certain categories or lists of statutory auditors or audit firms as regards the appointment of a particular statutory auditor or audit firm to carry out the statutory audit and, where applicable, the assurance of sustainability reporting of that entity shall be prohibited. Any such existing clauses shall be null and void.
 Member States shall ensure that shareholders or members of large undertakings subject to Articles 19a and 29a of Directive 2013/34/EU, except undertakings referred to in point (a) of point (1) of Article 2 of that Directive, and which represent more than 5 % of the voting rights or 5 % of the capital of the undertaking, acting individually or collectively, have the right to table a draft resolution to be adopted in the general meeting of shareholders or members, requiring that an accredited third party that does not belong to the same audit firm or network as the statutory auditor or audit firm carrying out the statutory audit prepare a report on certain elements of the sustainability reporting and that such report be made available to the general meeting of shareholders or members.';
 (26) Article 38 is amended as follows:
 (a) paragraph 1 is replaced by the following:
-'1.
-Member States shall ensure that statutory auditors or audit firms may be dismissed only where there are proper grounds. Divergence of opinions on accounting treatments, audit procedures or, where applicable, on sustainability reporting or assurance procedures shall not be proper grounds for dismissal.';
+'1. Member States shall ensure that statutory auditors or audit firms may be dismissed only where there are proper grounds. Divergence of opinions on accounting treatments, audit procedures or, where applicable, on sustainability reporting or assurance procedures shall not be proper grounds for dismissal.';
 (b) in paragraph 2, the following subparagraph is added:
 'The obligation to inform provided for in the first subparagraph shall also apply to the assurance of sustainability reporting.';
 (c) in paragraph 3, the following subparagraph is added:
 'The first subparagraph shall also apply to the assurance of sustainability reporting.';
 (27) Article 39 is amended as follows:
 (a) the following paragraph is inserted:
-'4a.
-Member States may allow the functions assigned to the audit committee relating to sustainability reporting and relating to the assurance of sustainability reporting to be performed by the administrative or supervisory body as a whole or by a dedicated body established by the administrative or supervisory body.';
+'4a. Member States may allow the functions assigned to the audit committee relating to sustainability reporting and relating to the assurance of sustainability reporting to be performed by the administrative or supervisory body as a whole or by a dedicated body established by the administrative or supervisory body.';
 (b) in paragraph 6, points (a) to (e) are replaced by the following:
 '(a)
 inform the administrative or supervisory body of the audited entity of the outcome of the statutory audit and, where applicable, of the outcome of the assurance of sustainability reporting and explain how the statutory audit and the assurance of sustainability reporting contributed to the integrity of financial reporting and sustainability reporting respectively, and what the role of the audit committee was in that process;
@@ -112,13 +106,11 @@ inform the administrative or supervisory body of the audited entity of the outco
 (e) review and monitor the independence of the statutory auditors or the audit firms in accordance with Articles 22, 22a, 22b, 24a, 24b, 25b, 25c and 25d of this Directive and with Article 6 of Regulation (EU) No 537/2014, and in particular the appropriateness of the provision of non-audit services to the audited entity in accordance with Article 5 of that Regulation;';
 (28) Article 45 is amended as follows:
 (a) paragraph 1 is replaced by the following:
-'1.
-The competent authorities of a Member State shall, in accordance with Articles 15, 16 and 17 of this Directive, register every third-country auditor and audit entity, where that third-country auditor or audit entity provides an audit report concerning the annual or consolidated financial statements, or, where applicable, an assurance report concerning the annual or consolidated sustainability reporting of an undertaking incorporated outside the Union whose transferable securities are admitted to trading on a regulated market of that Member State, defined in point (21) of Article 4(1) of Directive 2014/65/EU of the European Parliament and of the Council, except where the undertaking in question is an issuer exclusively of outstanding debt securities for which one of the following applies:
+'1. The competent authorities of a Member State shall, in accordance with Articles 15, 16 and 17 of this Directive, register every third-country auditor and audit entity, where that third-country auditor or audit entity provides an audit report concerning the annual or consolidated financial statements, or, where applicable, an assurance report concerning the annual or consolidated sustainability reporting of an undertaking incorporated outside the Union whose transferable securities are admitted to trading on a regulated market of that Member State, defined in point (21) of Article 4(1) of Directive 2014/65/EU of the European Parliament and of the Council, except where the undertaking in question is an issuer exclusively of outstanding debt securities for which one of the following applies:
 (a) such securities have been admitted to trading on a regulated market in a Member State, defined in point (21) of Article 4(1) of Directive 2014/65/EU prior to 31 December 2010 and the denomination per unit of which is, at the date of issue, at least EUR 50 000 or, in the case of debt securities denominated in another currency, equivalent, at the date of issue, to at least EUR 50 000;
 (b) such securities are admitted to trading on a regulated market in a Member State, defined in point (21) of Article 4(1) of Directive 2014/65/EU from 31 December 2010 and the denomination per unit of which is, at the date of issue, at least EUR 100 000 or, in case of debt securities denominated in another currency, equivalent, at the date of issue, to at least EUR 100 000.
 (b) paragraphs 4 to 6 are replaced by the following:
-'4.
-Without prejudice to Article 46, audit reports concerning annual accounts or consolidated accounts or, where applicable, the assurance reports concerning annual or consolidated sustainability reporting referred to in paragraph 1 of this Article issued by third-country auditors or audit entities that are not registered in the Member State shall have no legal effect in that Member State.
+'4. Without prejudice to Article 46, audit reports concerning annual accounts or consolidated accounts or, where applicable, the assurance reports concerning annual or consolidated sustainability reporting referred to in paragraph 1 of this Article issued by third-country auditors or audit entities that are not registered in the Member State shall have no legal effect in that Member State.
 5. A Member State may register a third-country audit entity for the purpose of the audit of financial statements only if:
 (a) the majority of the members of the administrative or management body of the third-country audit entity meet requirements which are equivalent to those laid down in Articles 4 to 10, with the exception of Article 7(2), Article 8(3) and the second subparagraph of Article 10(1);
 (b) the third-country auditor carrying out the audit on behalf of the third-country audit entity meets requirements which are equivalent to those laid down in Articles 4 to 10, with the exception of Article 7(2), Article 8(3) and the second subparagraph of Article 10(1);
@@ -138,8 +130,6 @@ The Commission shall be empowered to adopt delegated acts in accordance with Art
 (a) in paragraph 2, the following subparagraph is added:
 'The power to adopt delegated acts referred to in Article 26a(2) shall be conferred on the Commission for an indeterminate period of time.';
 (b) paragraph 3 is replaced by the following:
-'3.
-The delegation of power referred to in Article 26(3), Article 26a(3), Article 45(6), Article 46(2) and Article 47(3) may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.';
+'3. The delegation of power referred to in Article 26(3), Article 26a(3), Article 45(6), Article 46(2) and Article 47(3) may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.';
 (c) paragraph 5 is replaced by the following:
-'5.
-A delegated act adopted pursuant to Article 26(3), Article 26a(3), Article 45(6), Article 46(2) or Article 47(3) shall enter into force only if no objection has been expressed either by the European Parliament or the Council within a period of four months of notification of that act to the European Parliament and the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by two months at the initiative of the European Parliament or of the Council.'.
+'5. A delegated act adopted pursuant to Article 26(3), Article 26a(3), Article 45(6), Article 46(2) or Article 47(3) shall enter into force only if no objection has been expressed either by the European Parliament or the Council within a period of four months of notification of that act to the European Parliament and the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by two months at the initiative of the European Parliament or of the Council.'.
