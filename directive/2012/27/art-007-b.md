@@ -1,0 +1,4 @@
+# Article 7b
+Alternative policy measures
+1. Where Member States decide to fulfil their obligations to achieve the savings required under Article 7(1) by way of alternative policy measures, they shall ensure, without prejudice to Article 7(4) and (5), that the energy savings required under Article 7(1) are achieved among final customers.
+2. For all measures other than those relating to taxation, Member States shall put in place measurement, control and verification systems under which documented verification is carried out on at least a statistically significant proportion and representative sample of the energy efficiency improvement measures put in place by the participating or entrusted parties. The measurement, control and verification shall be carried out independently of the participating or entrusted parties.
