@@ -1,0 +1,2 @@
+# Sole article
+The Commission instructs the central administrator of the Union Registry to return to the accounts of Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden and the United Kingdom the assigned amount units set out in Annex.
