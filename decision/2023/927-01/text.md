@@ -1,0 +1,2 @@
+Sole article
+The central administrator of the European Union Transaction Log is instructed to enter corrections to the national allocation tables of Belgium, Czechia, Denmark, Germany, Spain, France, Croatia, Italy, Lithuania, the Netherlands, Poland and Sweden, with the final annual amounts for the transitional free allocation of emission allowances for the period from 2021 to 2025, as set out in the Annex, into the European Union Transaction Log.
