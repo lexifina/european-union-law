@@ -1,0 +1,6 @@
+# Article 19a
+Resources from the European Union Recovery Instrument
+1. Measures referred to in points (d) and (e) of Article 1(2) of Council Regulation (EU) 2020/2094 ( ) shall be implemented under this Decision through the expenditure of an amount of up to EUR 2 056 480 000 in current prices as referred to in point (a)(iii) of Article 2(2) of that Regulation in 2018 prices, subject to Article 3(3), (4), (7) and (9) of that Regulation.
+2. The amount referred to in paragraph 1 of this Article shall constitute external assigned revenue as set out in Article 3(1) of Regulation (EU) 2020/2094.
+3. Measures referred to in paragraph 1 of this Article shall be eligible for financial assistance in accordance with conditions set out in this Decision and shall be implemented in full respect of the objectives of Regulation (EU) 2020/2094.
+4. Without prejudice to conditions of eligibility of actions in favour of third countries set out in this Decision, the financial assistance referred to in this Article may be granted to a third country only where that assistance is implemented in full respect of the objectives of Regulation (EU) 2020/2094, regardless of whether or not that third country participates in the Union Mechanism.
