@@ -1,0 +1,5 @@
+# Article 16a
+1. The Member States and the Commission shall each adopt and implement appropriate technical and organisational measures, including as regards the computerised data system referred to in Article 8a, to ensure and to be able to demonstrate that their collection, processing, compilation and transmission of individual data are restricted to the purposes of this Regulation.
+2. Individual data shall be kept as long as they are needed to perform time series analyses.
+3. Individual data shall not be made available to persons other than those whose functions require them to have access to those data for the purposes of this Regulation.
+4. It shall be prohibited for any person participating or having participated in the FSDN to divulge any individual data or any other individual details the knowledge of which was acquired in the exercise of their duties or otherwise incidentally to such exercise. Member States and the Commission shall take all appropriate measures to address infringements of that prohibition.
