@@ -1,0 +1,4 @@
+# Article 26a
+Eligibility of expenditure for operations supported under OP I during their suspension as a result of the outbreak of COVID-19
+Delays in the delivery of food and/or basic material assistance as a result of the outbreak of COVID-19 shall not lead to a reduction of the eligible costs borne by the purchasing body or partner organisations in accordance with Article 26(2). Such costs may be declared to the Commission in their entirety in accordance with Article 26(2) before the food and/or basic material assistance is delivered to the most deprived persons, provided that delivery is resumed after the end of the crisis associated with the outbreak of COVID-19.
+Where food is spoiled because of the suspension of delivery as a result of the outbreak of COVID-19, the costs set out in point (a) of Article 26(2) shall not be reduced.
