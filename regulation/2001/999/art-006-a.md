@@ -1,0 +1,5 @@
+# Article 6a
+Breeding Programmes
+1. Member States may introduce breeding programmes to select for resistance to TSEs in their ovine populations. Those programmes shall include a framework to recognise the TSE-resistant status of certain flocks and may be extended to include other animal species based on scientific evidence corroborating the resistance to TSE of particular genotypes of those species.
+2. Specific rules for the programmes provided for in paragraph 1 of this Article shall be adopted in accordance with the procedure referred to in Article 24(2).
+3. Member States which introduce breeding programmes shall submit regular reports to the Commission in order to enable the programmes to be scientifically evaluated, in particular with regard to their impact on the incidence of TSEs but also on genetic diversity and variability and on the maintenance of old or rare ovine breeds or of those that are well-adapted to a particular region. The scientific results and overall consequences of the breeding programmes shall be evaluated regularly, and where necessary, those programmes shall be amended accordingly.
