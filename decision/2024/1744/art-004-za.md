@@ -1,0 +1,26 @@
+# Article 4za
+1. It shall be prohibited to purchase, import, transfer, sell, supply or export, directly or indirectly, Ukrainian cultural property goods and other goods of archaeological, historical, cultural, rare scientific or religious importance, where there are reasonable grounds to suspect that the goods have been removed from Ukraine without the consent of their legitimate owner or have been removed in breach of Ukrainian law or international law, in particular if the goods form an integral part of the public collections listed in the inventories of the conservation collections of Ukrainian museums, archives or libraries, or of the inventories of Ukrainian religious institutions.
+2. It shall be prohibited to provide, directly or indirectly, technical assistance, brokering services, financing or financial assistance or any other services related to the prohibition in paragraph 1.
+3. The prohibition in paragraphs 1 and 2 shall not apply if it is demonstrated that:
+(a) the goods were exported from Ukraine prior to 1 March 2014; or
+(b) the goods are being safely returned to their legitimate owners in Ukraine.'
+;
+(19) Article 5b is replaced by the following:
+'Article 5b
+1. When selling, supplying, transferring or exporting to a third country, with the exception of partner countries listed in Annex VII to this Decision, goods or technology as listed in Annexes XI, XX and XXXV to Regulation (EU) No 833/2014, common high priority items as listed in Annex XL to Regulation (EU) No 833/2014, or firearms and ammunition as listed in Annex I to Regulation (EU) No 258/2012, exporters shall, as of 20 March 2024, contractually prohibit re-exportation to Russia and re-exportation for use in Russia.
+2. Paragraph 1 shall not apply to:
+(a) the execution of contracts relating to goods falling under CN codes 8457 10, 8458 11, 8458 91, 8459 61, 8466 93, as listed in Annex XL to Regulation (EU) No 833/2014;
+(b) the execution of contracts concluded before 19 December 2023 and relating to goods other than those referred to in point (a), until 1 January 2025 or until their expiry date, whichever is earlier.
+2a. Paragraph 1 shall not apply to public contracts concluded with a public authority in a third country or with an international organisation.
+2b. Exporters shall inform the competent authority of the Member State where they are resident or established of any public contract they concluded that benefited from the exemption under paragraph 2a, within 2 weeks of its conclusion. The Member State concerned shall inform the other Member States and the Commission of any information received under this paragraph within 2 weeks of its receipt.
+3. In application of paragraph 1, exporters shall ensure that the agreement with the third-country counterpart contains adequate remedies in the event of a breach of a contractual obligation concluded in accordance with paragraph 1.
+4. If the third-country counterpart breaches any of the contractual obligations concluded in accordance with paragraph 1, exporters shall inform the competent authority of the Member State where they are resident or established as soon as they become aware of the breach.
+5. Member States shall inform each other and the Commission of detected instances of a breach or circumvention of a contractual obligation concluded in accordance with paragraph 1.'
+;
+(20) the following articles are inserted:
+'Article 5ba
+1. When selling, licensing or transferring in any other way intellectual property rights or trade secrets as well as granting rights to access or re-use any material or information protected by intellectual property rights or protected as trade secret related to the common high priority items as listed in Annex XL to Regulation (EU) No 833/2014, natural and legal persons, entities and bodies shall, as of 26 December 2024, contractually prohibit their third-country counterparts, and require them to prohibit possible sublicensees of such intellectual property rights or trade secret, from using such intellectual property rights, trade secrets or other information in connection with common high priority items as listed in Annex XL to Regulation (EU) No 833/2014 that are intended for sale, supply, transfer or export, directly or indirectly, to Russia or for use in Russia.
+2. Paragraph 1 shall not apply to the execution of contracts concluded before 25 June 2024 until 26 June 2025 or until their expiry date, whichever is earlier.
+3. In application of paragraph 1, natural and legal persons, entities and bodies shall ensure that the agreement with the third-country counterpart contains adequate remedies in the event of a breach of a contractual obligation concluded in accordance with paragraph 1.
+4. If the third-country counterpart breaches any of the contractual obligations concluded in accordance with paragraph 1, natural and legal persons, entities and bodies shall inform the competent authority of the Member State where they are resident or established as soon as they become aware of the breach.
+5. Member States shall inform each other and the Commission of detected instances of a breach or circumvention of a contractual obligation concluded in accordance with paragraph 1.
