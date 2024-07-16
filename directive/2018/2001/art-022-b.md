@@ -1,0 +1,8 @@
+# Article 22b
+Conditions for reduction of the target for the use of renewable fuels of non-biological origin in the industry sector
+1. A Member State may reduce the contribution of renewable fuels of non-biological origin used for final energy and non-energy purposes referred to in Article 22a(1), fifth subparagraph, by 20 % in 2030, provided that:
+(a) that Member State is on track towards its national contribution to the binding overall Union target set in Article 3(1), first subparagraph, which is at least equivalent to its expected national contribution in accordance with the formula referred to in Annex II to Regulation (EU) 2018/1999; and
+(b) the share of hydrogen, or its derivatives, produced from fossil fuels which is consumed in that Member State is not more than 23 % in 2030 and not more than 20 % in 2035.
+Where any of those conditions are not fulfilled, the reduction referred to in the first subparagraph shall cease to apply.
+2. Where a Member State applies the reduction referred to in paragraph 1, it shall notify the Commission thereof, together with its integrated national energy and climate plans submitted pursuant to Articles 3 and 14 of Regulation (EU) 2018/1999 and as part of its integrated national energy and climate progress reports submitted pursuant to Article 17 of that Regulation. The notification shall include information about the updated share of renewable fuels of non-biological origin and all relevant data to demonstrate that conditions set out in paragraph 1, points (a) and (b), of this Article are fulfilled.
+The Commission shall monitor the situation in Member States benefitting from a reduction with a view to verifying the ongoing fulfilment of conditions set out in paragraph 1, points (a) and (b).
