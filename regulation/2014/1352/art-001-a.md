@@ -1,0 +1,4 @@
+# Article 1a
+It shall be prohibited to:
+(a) provide technical assistance related to military activities and to the provision, manufacture, maintenance and use of arms and related materiel of all types, including weapons and ammunition, military vehicles and equipment, paramilitary equipment, and spare parts therefor, directly or indirectly to any natural or legal person, entity or body, as listed in Annex I;
+(b) provide financing or financial assistance related to military activities, including in particular grants, loans and export credit insurance, as well as insurance and reinsurance, for any sale, supply, transfer or export of arms and related materiel, or for the provision of related technical assistance, directly or indirectly to any natural or legal person, entity or body, as listed in Annex I.
