@@ -1,0 +1,2 @@
+# Sole article
+The central administrator shall enter the national aviation allocation tables of Belgium, Bulgaria, Czechia, Denmark, Germany, Estonia, Ireland, Greece, Spain, France, Croatia, Italy, Cyprus, Latvia, Lithuania, Luxembourg, Hungary, Malta, Netherlands, Austria, Poland, Portugal, Romania, Slovenia, Slovakia, Finland and Sweden for 2024 and 2025, as set out in the Annex, in the Union Registry.
