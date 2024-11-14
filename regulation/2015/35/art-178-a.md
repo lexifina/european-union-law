@@ -1,0 +1,6 @@
+# Article 178a
+Spread risk on securitisation positions: transitional provisions
+1. Notwithstanding Article 178(3), securitisations issued before 1 January 2019 that qualify as type 1 securitisations in accordance with Article 177(2) in the version in force on 31 December 2018 shall be assigned a risk factor stressi in accordance with Article 178(3) even where those securitisations are not STS securitisations which fulfil the requirements set out in Article 243 of Regulation (EU) No 575/2013.
+2. Paragraph 1 shall apply only in circumstances where no new underlying exposures were added or substituted after 31 December 2018.
+3. Notwithstanding Article 178(3), securitisations issued before 18 January 2015 that qualify as type 1 securitisations in accordance with Article 177(4) in the version in force on 31 December 2018 shall be assigned a risk factor stressi in accordance with Articles 177 and 178 in the version in force on 31 December 2018.
+4. Notwithstanding Article 178(3), securitisations issued before 1 January 2019 that qualify as type 1 securitisations in accordance with Article 177(5) in the version in force on 31 December 2018 shall, until 31 December 2025, be assigned a risk factor stressi in accordance with Articles 177 and 178 in the version in force on 31 December 2018.
