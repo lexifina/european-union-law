@@ -1,0 +1,6 @@
+# Commission Implementing Decision (EU) 2024/3111 of 6 December 2024 amending Implementing Decision (EU) 2024/2918 concerning certain emergency measures relating to sheep pox and goat pox in Bulgaria (notified under document C(2024) 8774)
+
+Decision 2024/3111 · no longer in force · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024D3111>
+
+In force from 2024-12-06 to 2025-05-31, as the Publications Office records it. Its articles are not in this folder now; the text it had is in the history:
+`python tools/on.py 2025-05-31 decision-2024-3111`.
