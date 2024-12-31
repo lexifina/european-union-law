@@ -1,0 +1,2 @@
+# Article 17a
+By 31 December 2028, the Commission shall draw up a report assessing the consequences of the provisions of this Regulation relating to the occasional passenger services sector in respect of road safety and social aspects, in particular the working conditions of drivers. The Commission shall send that report to the European Parliament and the Council. If it considers it to be appropriate, the Commission shall make relevant legislative proposals.
