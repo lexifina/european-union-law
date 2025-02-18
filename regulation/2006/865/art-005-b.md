@@ -1,0 +1,3 @@
+# Article 5b
+Specific content of permits and certificates for live rhinoceros and live elephants
+Permits and certificates issued under Article 4 or Article 5 of Regulation (EC) No 338/97 for import or re-export of live rhinoceroses or live elephants from populations included in Annex B to that Regulation shall contain a condition stating that horn or ivory from those animals or from their progeny may not enter commercial trade or commercial activities within the Union. In addition, live rhinoceroses or live elephants from those populations shall not be subject to trophy hunting outside of their historic range.

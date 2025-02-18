@@ -1,0 +1,8 @@
+# Article 5c
+Purpose of transaction
+1. The purpose of a transaction shall be indicated using one of the codes in point 1 of Annex IX to this Regulation. Where non-commercial aspects are not clearly predominant, the purpose-of-transaction code T shall be used, except where there is an alternative code that more precisely reflects the nature of the transaction between the (re-)exporter and importer or the intended use by the importer, in which case that other code shall be used.
+Where non-commercial aspects of the transaction are clearly predominant, the code that best describes the nature of the transaction or the intended use shall be used.
+2. For an export permit, the nature of the transaction between the exporter and importer shall determine the purpose-of-transaction code. For a re-export certificate, the nature of the transaction between the re-exporter and importer shall determine the purpose-of-transaction code.
+The code shall indicate the reason why there is an exchange or movement of the specimen(s) from the exporter to the importer or from the re-exporter to the importer.
+3. For an import permit or introduction-from-the-sea certificate, the intended use of the specimens by the importer shall determine the purpose-of-transaction code. The code shall indicate the reason why the importer has requested or is receiving the specimen.
+4. When an export permit and an import permit or a re-export certificate and an import permit are issued, the purpose-of-transaction code used on the import permit may differ from that on the export permit or re-export certificate, respectively.
