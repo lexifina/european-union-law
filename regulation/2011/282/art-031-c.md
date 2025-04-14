@@ -1,0 +1,2 @@
+# Article 31c
+For the purpose of determining the place of supply of telecommunications, broadcasting or electronically supplied services provided by a taxable person acting in his own name together with accommodation in the hotel sector or in sectors with a similar function, such as holiday camps or sites developed for use as camping sites, those services shall be regarded as being supplied at those locations.
