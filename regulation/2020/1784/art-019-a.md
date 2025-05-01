@@ -1,0 +1,4 @@
+# Article 19a
+Electronic service through the European electronic access point
+1. The service of judicial documents may be effected directly on a person who has a known address for service in another Member State through the European electronic access point established under Article 4(1) of Regulation (EU) 2023/2844 of the European Parliament and of the Council ( ), provided that the addressee has given prior express consent to the use of that electronic means for serving documents in the course of the legal proceedings concerned.
+2. The addressee shall confirm the receipt of the documents with an acknowledgment of receipt, including the date of the receipt. The date of service of documents shall be the date specified in the acknowledgment of receipt. The same rule shall apply in the case of service of refused documents which is remedied in accordance with Article 12(5).
