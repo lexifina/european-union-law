@@ -1,0 +1,4 @@
+# Article 40a
+Transitional provisions
+1. Notwithstanding the application of the provisions of this Regulation, as amended by Commission Delegated Regulation (EU) 2018/829 ( ), national authorities shall, until 31 December 2018, also continue to grant type-approvals to agricultural and forestry vehicle types, or types of systems, components or separate technical units in accordance with this Regulation, in its version applicable on 8 June 2018.
+2. Notwithstanding the application of the provisions of this Regulation, as amended by Delegated Regulation (EU) 2018/829, the Member States shall, until 30 June 2019, also permit the placing on the market, registration or entry into service of agricultural and forestry vehicles, systems, components or separate technical units based on a type approved in accordance with this Regulation, in its version applicable on 8 June 2018.
