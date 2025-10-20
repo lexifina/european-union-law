@@ -1,0 +1,5 @@
+# Article 4i
+Execution of the request for recovery
+1. For the purposes of the recovery in the State of the requested authority, any claim in respect of which a request for recovery has been made shall be treated as if it was a claim of that State, except where otherwise provided for in this Title. The requested authority shall make use of the powers and procedures provided under the laws, regulations or administrative provisions of that State, except where otherwise provided for in this Title.
+2. The State of the requested authority shall not be obliged to grant to claims whose recovery is requested preferences accorded to similar claims arising in the State of the requested authority, except where otherwise agreed or provided under the law of that State. A State which, in the execution of this Title, grants preferences to claims arising in another State may not refuse to grant the same preferences to the same or similar claims of other Member States on the same conditions.
+3. The State of the requested authority shall recover the claim in its own currency.

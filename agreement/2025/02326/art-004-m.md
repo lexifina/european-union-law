@@ -1,0 +1,11 @@
+# Article 4m
+Limits to the requested authority's obligations
+1. The requested authority shall not be obliged to grant the assistance provided for in Articles 4f to 4l if the initial request for assistance pursuant to Articles 4d, 4f or 4l is made in respect of claims which are more than five years old, from the date the claim concerned may no longer be contested in the State of the applicant authority. For contested claims, this period shall be calculated from the date the dispute is decided by the final decision.
+Moreover, in cases where a postponement of the payment or instalment plan has been granted by the State of the applicant authority, the five year period shall be deemed not to begin before the moment when the entire payment period has come to its end. However, in those cases the requested authority shall not be obliged to grant assistance in respect of claims which are more than 10 years old, from the date referred to in the first subparagraph of this paragraph.
+2. A State shall not be obliged to grant assistance if the total amount of the claims covered by this Title, for which recovery assistance is requested, is less than an amount to be determined in EUR by the Joint Committee.
+3. As long as the Joint Committee has not adopted or amended any such threshold, the amount referred to in paragraph 2 shall be set at:
+(a) EUR 10 000, starting from the date of the entry into effect of this Title;
+(b) EUR 5 000, provided that, on a yearly average of a five-year period starting on 1 January of each calendar year, no State has received more than 200 requests for recovery pursuant to Article 4f(1); otherwise, the threshold remains at EUR 10 000.
+The threshold of EUR 5 000 will be set back to EUR 10 000 if on a yearly average of a five-year period starting on 1 January of each calendar year, a State has received more than 250 requests for recovery pursuant to Article 4f(1). Subparagraph (b) of this paragraph can be applied anew thereafter.
+The Joint Committee shall inform the Member States and Switzerland of any changes in the yearly applicable threshold.
+4. The requested authority shall inform the applicant authority of the grounds for refusing a request for assistance.
