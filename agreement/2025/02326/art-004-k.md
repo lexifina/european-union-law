@@ -1,0 +1,6 @@
+# Article 4k
+Amendment or withdrawal of the request for recovery assistance
+1. The applicant authority shall inform the requested authority immediately of any subsequent amendment to its request for recovery or of the withdrawal of its request, indicating the reasons for the amendment or withdrawal.
+2. If the amendment of the request is caused by a decision of the competent body referred to in Article 4j(1), the applicant authority shall communicate this decision together with a revised uniform instrument permitting enforcement in the State of the requested authority. The requested authority shall then proceed with further recovery measures on the basis of the revised uniform instrument.
+Recovery or precautionary measures already taken on the basis of the original uniform instrument permitting enforcement in the State of the requested authority may be continued on the basis of the revised uniform instrument, unless the amendment of the request is due to invalidity of the initial instrument permitting enforcement in the State of the applicant authority or the original uniform instrument permitting enforcement in the State of the requested authority.
+Articles 4h and 4j shall apply in relation to the revised uniform instrument.
