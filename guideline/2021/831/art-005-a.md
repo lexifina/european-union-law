@@ -1,0 +1,6 @@
+# Article 5a
+Identification of IFs for which invididual statistical information is to be reported
+1. NCBs shall report to the ECB statistical information set out in Article 5b for selected IFs which are resident in their euro area Member States. The panel of IFs covered in the reporting shall comprise at a minimum the largest IFs in each UCITS and non-UCITS category specified in Article 3(4), accounting for at least 60 % of the value of the total IF shares/units issued in each UCITS and non-UCITS category in each Member State. IFs granted derogations in accordance with Article 10(1), (2), (5) and (6) of Regulation (EU) 2024/1988 (ECB/2024/17) shall be excluded from the value of the total IF shares/units issued and shall be excluded from the panel.
+2. NCBs may choose not to report to the ECB IFs with total IF shares/units issued less than EUR 50 million, irrespectively of the percentage threshold referred to in paragraph 1.
+3. NCBs shall review the composition of the panel at least every two years.
+4. IFs included in the panel shall be subsequently excluded from the panel only where they leave the actual reporting population of IFs due to closure, merger or reclassification into another sector.

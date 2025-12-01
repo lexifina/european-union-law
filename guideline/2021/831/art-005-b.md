@@ -1,0 +1,4 @@
+# Article 5b
+Statistical information to be reported on individual IF statistics
+1. NCBs shall report to the ECB statistical information collected in accordance with Article 5(1), points (a) and (b), of Regulation (EU) 2024/1988 (ECB/2024/17) on the end-month outstanding amounts of assets and liabilities and issuance and redemption of IF shares/units issued specified in Part 1, Table 2, of Annex I to this Guideline, of the IFs referred to in Article 5a of this Guideline.
+2. Where NCBs revise the aggregated statistical information in accordance with Article 3(8), they shall also revise the statistical information on individual IF statistics pursuant to paragraph 1 where necessary. NCBs shall transmit such revisions to the ECB within one month following the transmission of revisions of the aggregated statistical information pursuant to Article 3(8).
