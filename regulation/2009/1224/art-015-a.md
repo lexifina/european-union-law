@@ -1,0 +1,3 @@
+# Article 15a
+Electronic fishing logbook and other systems for vessels of less than 12 metres in length overall
+For the purposes of Articles 14 and 15, for catching vessels of less than 12 metres in length overall Member States may use a system for fishing logbooks developed at national or Union level. If one or more Member States so request by 10 May 2024, the Commission shall develop such a system for catching vessels of less than 12 metres in length overall. If one or more Member States so request, the system developed by the Commission shall be such as to allow the operators concerned to also fulfil their obligations under Articles 9, 19a, 20, 21, 22, 23 and 24. A requesting Member State shall implement the system as developed by the Commission.
