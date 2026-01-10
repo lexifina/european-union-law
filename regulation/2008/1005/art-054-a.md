@@ -1,0 +1,3 @@
+# Article 54a
+Annexes and documents
+The Commission is empowered to adopt delegated acts in accordance with Article 54b amending Annex I, Annex II, including the Appendix thereto, and Annex IV, as well as supplementing this Regulation by adopting and keeping up to date a template for the document referred to in Article 14(1), point (b)(ii), in order to take into account international developments in catch documentation schemes, scientific developments and technical progress, including adaptations for the purpose of the implementation of CATCH. The Commission is also empowered to adopt delegated acts in accordance with Article 54b amending Annex I each year on the basis of the information collected under Chapters II, III, IV, V, VIII, X and XII.
