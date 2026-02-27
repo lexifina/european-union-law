@@ -1,0 +1,2 @@
+# Article 7a
+Annexes II and III shall contain, where available, the information necessary to identify the natural or legal persons, groups or entities concerned. With regard to natural persons, such information may include: names and aliases; date and place of birth; nationality; passport and identity card numbers; gender; address, if known; and function or profession. With regard to legal persons, groups or entities, such information may include: names, place and date of registration, registration number and place of business.
