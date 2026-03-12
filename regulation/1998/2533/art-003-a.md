@@ -1,0 +1,3 @@
+# Article 3a
+Statistical principles underlying European statistics produced by the ESCB
+The development, production and dissemination of European statistics by the ESCB shall be governed by the principles of impartiality, objectivity, professional independence, cost-effectiveness, statistical confidentiality, minimisation of the reporting burden and high output quality, including reliability and the definitions of these principles shall be adopted, elaborated on and published by the ECB. These principles are similar to the statistical principles of Regulation (EC) No 223/2009 of the European Parliament and of the Council of 11 March 2009 on European statistics ( ).
