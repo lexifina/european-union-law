@@ -1,0 +1,3 @@
+# Article 30a
+Model animal health/official certificate for the entry into the Union of products of animal origin and certain goods that originated in the Union, are moved to a third country or territory and moved back to the Union after unloading, storage and reloading in that third country or territory
+The animal health/official certificate referred to in Article 1(3), point (b)(i), to be used for the entry into the Union of products of animal origin and certain goods that originated in the Union, are moved to a third country or territory and moved back to the Union after unloading, storage and reloading in that third country or territory, shall correspond to the model STORAGE-TC-PAO drawn up in accordance with the model set out in Chapter 53 of Annex III.
