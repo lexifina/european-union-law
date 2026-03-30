@@ -1,0 +1,3 @@
+# Article 79a
+Assessment of information in relation to the eligibility of asset-backed securities
+The Eurosystem may decide not to accept ABSs for use as collateral in Eurosystem credit operations on the basis of its assessment of the information provided. In its assessment, the Eurosystem shall take into account whether the information submitted is deemed sufficiently clear, consistent and comprehensive to demonstrate fulfilment of each of the eligibility criteria applicable to ABSs, in particular with respect to whether the cash-flow generating assets have been acquired in a manner which the Eurosystem considers to be a 'true sale' as laid down in Article 75(2).

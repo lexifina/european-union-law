@@ -1,0 +1,4 @@
+# Article 64a
+Marketable assets other than ABSs and covered bonds
+1. In order to be eligible, marketable assets other than ABSs, legislative covered bonds and multi cédulas shall be unsecured obligations of both the issuer and guarantor. For marketable assets with more than one issuer or with more than one guarantor, the requirement in this paragraph shall apply to each issuer and each guarantor.
+2. Marketable assets which are secured and were eligible before 1 January 2021 but do not comply with the eligibility requirements as set out in this Article shall remain eligible until 1 January 2026, provided that they fulfil all other eligibility criteria for marketable assets. By derogation from the first sentence of this paragraph, covered bonds which are neither legislative covered bonds nor multi cédulas, shall become ineligible from 1 January 2021.
