@@ -1,0 +1,4 @@
+# Article 3a
+Transitional measures for medical assessment protocols applied in accordance with point ARA.MED.330 of Annex VI (Part-ARA) and medical certificates issued on the basis thereof
+1. Competent authorities involved in medical assessment protocols, or wishing to join an existing medical assessment protocol, in accordance with point ARA.MED.330 of Annex VI (Part-ARA) applicable before 13 February 2025 may continue to apply the, or join the, relevant protocol until the end of its validity, where the validity has been determined before 13 August 2024.
+2. Holders of medical certificates issued in accordance with the medical assessment protocols referred to in paragraph 1 may exercise the privileges of their pilot licences on the basis of their medical certificates, as long as the relevant medical assessment protocol continues to apply in accordance with paragraph 1.
