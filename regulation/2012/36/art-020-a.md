@@ -1,0 +1,3 @@
+# Article 20a
+By way of derogation from Article 14, the competent authorities of the Member States, as identified on the websites listed in Annex III, may authorise, under such conditions as they deem appropriate, the transfer by or through a financial entity listed in Annex II of funds or economic resources, where the transfer is related to a payment by a person or entity not listed in Annex II in connection with the provision of financial support to Syrian nationals pursuing an education, professional training or engaged in academic research in the Union, provided that the competent authority of the relevant Member State has determined, on a case-by-case basis, that the payment will not directly or indirectly be received by a person or entity listed in Annex II.
+-----
