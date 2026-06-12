@@ -1,0 +1,3 @@
+# Article 18a
+Retrieval of VIS data for creating or updating an entry/exit record or a refusal of entry record of a visa holder in the EES
+Solely for the purpose of creating or updating an entry/exit record or a refusal of entry record of a visa holder in the EES in accordance with Article 14(2) and Articles 16 and 18 of Regulation (EU) 2017/2226, the competent authority for carrying out checks at borders at which the EES is operated shall be given access to retrieve from the VIS and import into the EES the data stored in the VIS and listed in points (c) to (f) of Article 16(2) of that Regulation.
