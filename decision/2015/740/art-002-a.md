@@ -1,0 +1,3 @@
+# Article 2a
+1. Member States shall inspect, in accordance with their national authorities and legislation and consistent with international law, all cargo to South Sudan in their territory, including seaports and airports, if they have information that provides reasonable grounds to believe that the cargo contains items whose supply, sale, transfer or export is prohibited under Article 1.
+2. Member States shall, upon discovery, seize and dispose of (such as through destruction, rendering inoperable, storage or transferring to a State other than the originating or destination States for disposal) items the supply, sale, transfer or export of which is prohibited under Article 1.
