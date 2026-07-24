@@ -1,0 +1,32 @@
+# Article 5ad
+1. It shall be prohibited to directly or indirectly engage in any transaction with a legal person, entity or body established outside of the Union that:
+(a) is a credit or financial institution or an entity providing crypto-asset services or payment services that provides such services to legal persons, entities and bodies listed in this Regulation or Regulation (EU) No 269/2014 or is otherwise significantly frustrating the purpose of the prohibitions in those Regulations, as listed in Part A of Annex XLV to this Regulation;
+(b) is a credit or financial institution or an entity providing crypto-asset services or payment services that supports Russia's war of aggression against Ukraine, including by processing transactions or providing export financing for trade operations that frustrate the purpose of this Regulation, as listed in Part B of Annex XLV to this Regulation;
+(c) is not a credit or financial institution or an entity providing crypto-asset services or payment services and is significantly frustrating the purpose of the prohibitions set out in Articles 3m, 3n and 3s of this Regulation, as listed in Part C of Annex XLV to this Regulation;
+(d) is not a credit or financial institution or an entity providing crypto-asset services or payment services and offers services that enable the performance of international transactions, including through payments from accounts in countries other than Russia, through netting, through set-off, through reconciliation or through settlement, that frustrate the purpose of the prohibitions in this Regulation or in Regulation (EU) No 269/2014, as listed in Part D of Annex XLV to this Regulation.
+2. The prohibition in paragraph 1 shall also apply with respect to:
+(a) a legal person, entity or body acting on behalf of, or at the direction of, an entity referred to in points (a), (b), (c) or (d) of paragraph 1;
+(b) an entity providing crypto-asset services or payment services that operates as a mirror or successor entity of an entity referred to in points (a) or (b) of paragraph 1;
+(c) an entity offering enabling services equivalent to those provided by the entities referred to in point (d) of paragraph 1.
+2a. For the purposes of paragraph 2, point (b), a mirror or successor entity of a listed entity is an entity where at least two of the following criteria are met:
+(a) substantially identical content, feeds or transaction flows;
+(b) continuity of branding, design or user interface;
+(c) overlapping ownership, control or management;
+(d) redirection or migration of users from a listed entity;
+(e) continuity of technical infrastructure, including use of the same code base, domains or applications.
+2b. For the purposes of paragraph 2, point (c), an equivalent enabling service is a service that meets the following criteria:
+(a) the service is offered by an entity that is not a credit institution or a financial institution or an entity providing crypto-asset services or payment services;
+(b) the service is addressed to Russian customers and has the stated intent to enable cross-border transactions, including through payments from accounts in countries other than Russia, through netting, through set-off, through reconciliation or through settlement;
+(c) the service does not exclude any of the transactions prohibited under this Regulation or Regulation (EU) No 269/2014.
+3. The prohibition in paragraph 1 shall not apply to transactions that are:
+(a) necessary for the export, sale, supply, transfer or transport of pharmaceutical, medical or agricultural and food products, including wheat and fertilisers, whose export, sale, supply, transfer or transport to Russia is allowed under this Regulation;
+(b) strictly necessary to ensure access to judicial, administrative or arbitral proceedings in a Member State, as well as for the recognition or enforcement of a judgment or an arbitration award rendered in a Member State, provided that such transactions are consistent with the objectives of this Regulation and Regulation (EU) No 269/2014; or
+(c) necessary for humanitarian purposes, such as delivering or facilitating the delivery of assistance, including medical supplies, food, or the transfer of humanitarian workers and related assistance or for evacuations;
+(d) necessary to the execution, until 25 April 2026, of contracts concluded before 24 October 2025 with the legal persons, entities or bodies listed in Part A of Annex XLV by Regulation (EU) 2025/2033, or of ancillary contracts necessary for the execution of such contracts; or
+(e) necessary for the reception of payments due by the legal persons, entities or bodies listed in Part A of Annex XLV by Regulation (EU) 2025/2033 pursuant to contracts performed before 24 October 2025.
+4. By way of derogation from paragraph 1, the competent authorities of a Member State may authorise transactions which are strictly necessary for the withdrawal of funds or the closing of accounts owned or held by a national of a Member State, of a country member of the European Economic Area or of Switzerland, or by natural persons having a temporary or permanent residence permit in a Member State, in a country member of the European Economic Area or in Switzerland, held at legal persons, entities or bodies listed in Annex XLV and which were included in that Annex on or after 24 July 2026, under such conditions as the competent authorities deem appropriate and after having determined that:
+(a) the transaction is necessary for such natural person to terminate operations, contracts or other agreements concluded with a legal person, entity or body listed in Annex XLV;
+(b) the authorisation is requested no later than three months after the date of application indicated in Annex XLV for the relevant legal person, entity or body listed therein;
+(c) the funds are transferred to a financial or credit institution incorporated or constituted under the law of a Member State, or to a financial or credit institution incorporated under the law of a third country that is owned or controlled by a financial or credit institution incorporated or constituted under the law of a Member State.
+Any authorisation under this paragraph shall be granted for a maximum period of validity of three months.
+The Member State concerned shall inform the other Member States and the Commission of any authorisation granted under this paragraph, within two weeks of the authorisation.
