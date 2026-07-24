@@ -1,0 +1,7 @@
+# Article 3t
+1. It shall be prohibited to sell, supply, transfer, or export, directly or indirectly, goods and technology and to provide, directly or indirectly, services to any natural or legal person, entity or body in Russia when such goods, technology and services are for the completion of liquefied natural gas projects such as terminals and plants or for the completion of crude oil projects in Russia, such as exploration and production projects.
+2. It shall be prohibited to:
+(a) provide, directly or indirectly, technical assistance or brokering services related to goods, technology and services in Russia when such goods, technology and services are intended for the completion of liquefied natural gas projects or crude oil projects as referred to in paragraph 1;
+(b) provide, directly or indirectly, financing or financial assistance related to goods, technology and services in Russia when such goods, technology and services are intended for the completion of liquefied natural gas projects or crude oil projects as referred to in paragraph 1.
+3. The prohibitions in paragraphs 1 and 2 relating to crude oil projects shall be without prejudice to the execution until 26 May 2025 of contracts concluded before 25 February 2025, or of ancillary contracts necessary for the execution of such contracts.
+4. The prohibition in paragraphs 1 and 2 shall not apply to oil production projects where regular commercial production was established prior to 25 February 2025.

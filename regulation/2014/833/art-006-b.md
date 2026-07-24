@@ -1,0 +1,8 @@
+# Article 6b
+1. Consistent with respect for the confidentiality of communications between lawyers and their clients guaranteed in Article 7 of the Charter of Fundamental Rights of the European Union and, where applicable, without prejudice to rules regarding the confidentiality of information held by judicial authorities, natural and legal persons, entities and bodies shall:
+(a) supply any information which would facilitate the implementation of this Regulation to the competent authority of the Member State where they are resident or located within two weeks of acquiring this information; and
+(b) cooperate with the competent authority in any verification of such information.
+1a. For the purposes of paragraph 1, the confidentiality of communications between lawyers and their clients shall include the confidentiality of communications relating to legal advice provided by other certified professionals who are authorised under national law to represent their clients in judicial proceedings, insofar as such legal advice is provided in connection with pending or prospective judicial proceedings.
+2. The Member State concerned shall transmit to the Commission any relevant information received pursuant to paragraph 1 within one month of receiving it. The Member State concerned may transmit such information in an anonymised form if an investigating or judicial authority has declared it to be confidential in the context of pending criminal investigations or criminal judicial proceedings.
+3. Any additional information received directly by the Commission shall be made available to the Member States.
+4. Any information provided or received in accordance with this Article shall be used only for the purposes for which it was provided or received.

@@ -1,0 +1,3 @@
+# Article 12h
+With regard to the Paks II project, the prohibitions in this Regulation shall not apply to activities necessary for the establishment, operation, maintenance, fuel supply and retreatment and safety of civil nuclear capabilities, and the continuation of design, construction and commissioning required for the completion of civil nuclear facilities, provided that any such activity has been notified by natural and legal persons, entities and bodies within two weeks of its start to the competent authority of the Member State where they are resident, located, established or incorporated.
+The Member State concerned shall inform the other Member States and the Commission of any information received under this Article within 2 weeks of its receipt.

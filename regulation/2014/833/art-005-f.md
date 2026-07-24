@@ -1,0 +1,3 @@
+# Article 5f
+1. It shall be prohibited to sell transferable securities denominated in any official currency of a Member State issued after 12 April 2022, or denominated in any other currency issued after 6 August 2023, or units in collective investment undertakings providing exposure to such securities, to any Russian national or natural person residing in Russia or any legal person, entity or body established in Russia.
+2. Paragraph 1 shall not apply to nationals of a Member State, of a country member of the European Economic Area or of Switzerland, or to natural persons having a temporary or permanent residence permit in a Member State, in a country member of the European Economic Area or in Switzerland.
