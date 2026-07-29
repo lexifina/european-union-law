@@ -1,0 +1,5 @@
+# Article 7a
+Rule-based liquidity transfer orders
+1. A TIPS DCA holder may specify a floor and/or a ceiling amount for its TIPS DCA.
+2. By setting a ceiling and opting for a rule-based liquidity transfer order, if, following the settlement of an instant payment order, a positive recall answer or a liquidity transfer order, the ceiling is breached, the TIPS DCA holder instructs the ECB to execute a rule-based liquidity transfer order that credits an MCA designated by that TIPS DCA holder. The credited MCA may belong to another participant in TARGET-[insert CB/country reference] or in another TARGET component system.
+3. By setting a floor and opting for a rule-based liquidity transfer order, if, following the settlement of an instant payment order, a positive recall answer or a liquidity transfer order, the floor is breached, a rule-based liquidity transfer order is initiated that debits an MCA authorised by the MCA holder. The debited MCA may belong to another participant in TARGET-[insert CB/country reference] or in another TARGET component system. The holder of the debited MCA must authorise its MCA to be debited in this manner.
