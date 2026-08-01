@@ -1,0 +1,5 @@
+# Article 4b
+It shall be prohibited:
+(a) to provide, directly or indirectly, technical assistance or brokering services related to the goods and technology listed in Annex III, or related to the provision, manufacture, maintenance and use of goods listed in Annex III, to any Iranian person, entity or body or for use in Iran;
+(b) to provide financing or financial assistance related to the goods and technology listed in Annex III, including in particular grants, loans and export credit insurance for any sale, supply, transfer or export of such items, or for any provision of related technical assistance or brokering services, directly or indirectly, to any Iranian person, entity or body, or for use in Iran;
+(c) to enter into any arrangement with an Iranian person, entity or body, or any person or entity acting on their behalf or at their direction, including the acceptance of loans or credit made by such person, entity or body, that would enable such person, entity or body to participate in or increase its participation, be that independently or as part of a joint venture or other partnership, in commercial activities involving technologies listed in Annex III.
