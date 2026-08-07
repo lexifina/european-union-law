@@ -1,0 +1,4 @@
+# Article 2a
+Transitional arrangements for certificates previously issued under Annex I (Part 21)
+1. A holder of a valid type certificate or a supplemental type certificate issued, or deemed to have been issued, by the Agency under Annex I (Part 21) may, until 25 August 2025 request to the Agency to maintain, from a given date, the type design approved under that certificate in accordance with Annex Ib (Part 21 Light), provided that the product covered by that certificate is within the scope of Article 2(2).
+2. Where a request is made pursuant to paragraph 1, that type certificate or supplemental type certificate shall be governed, as of the given date referred to in paragraph 1, by the provisions of Annex Ib (Part 21 Light) regarding the type certificates or supplemental type certificates, as applicable. The Agency shall amend the type certificate data sheet or supplemental type certificate data sheet accordingly.
