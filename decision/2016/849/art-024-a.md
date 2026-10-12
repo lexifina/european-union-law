@@ -1,0 +1,3 @@
+# Article 24a
+1. Where a Member State determines that an individual is working on behalf of or at the direction of a DPRK bank or financial institution, the Member State shall expel the individual from its territory for the purpose of repatriation to the individual's State of nationality, consistent with applicable law.
+2. Paragraph 1 shall not apply where the presence of the individual is required for the fulfilment of a judicial process or exclusively for medical, safety or other humanitarian purposes, or when the Sanctions Committee has determined on a case-by-case basis that the expulsion of the individual would be contrary to the objectives of UNSCR 1718 (2006), 1874 (2009), 2087 (2013), 2094 (2013), 2270 (2016) and 2321 (2016).
