@@ -1,0 +1,13 @@
+# Article 2y
+1. It shall be prohibited to engage, directly or indirectly, in any transaction with legal persons, entities or bodies listed in Annex V or with any legal person, entity or body established in Belarus whose proprietary rights are directly or indirectly owned for more than 50 % by an entity listed in Annex V.
+1a. The prohibition in paragraph 1 shall not apply to transactions:
+(a) that are necessary for the functioning of diplomatic and consular representations of the Union and of the Member States or of partner countries in Belarus, including delegations, embassies and missions, or international organisations in Belarus enjoying immunities in accordance with international law; or
+(b) made by nationals of a Member State who are residents of Belarus and were so before 24 February 2022;
+(c) necessary for the export, sale, supply, transfer or transport of pharmaceutical, medical or agricultural and food products, including wheat and fertilisers, the export, sale, supply, transfer or transport of which to Belarus is allowed under this Decision;
+(d) strictly necessary to ensure access to judicial, administrative or arbitral proceedings in a Member State, as well as for the recognition or enforcement of a judgment or an arbitration award rendered in a Member State, provided that such transactions are consistent with the objectives of this Decision; or
+(e) necessary for humanitarian purposes, such as delivering or facilitating the delivery of assistance, including medical supplies, food, or the transfer of humanitarian workers and related assistance or for evacuations;
+(f) necessary for the reception of payments due by the legal persons, entities or bodies referred to in Annex V pursuant to contracts and obligations performed before 24 April 2026.
+(g) strictly necessary for payment of reasonable professional fees or reimbursement of incurred expenses associated with the provision of legal services; or
+(h) that are necessary for the needs of state-funded intermediate organisations for the foreign cultural policy of the Member States in Belarus.
+1b. By way of derogation from paragraph 1, the competent authorities may authorise, under such conditions as they deem appropriate, transactions which are strictly necessary for divestment from Belarus or the wind-down of business activities in Belarus.
+2. For each legal person, entity or body referred to in Annex V, the prohibition set out in paragraph 1 shall apply as of the date mentioned for it in that Annex. The prohibition shall apply as of that same date to any legal person, entity or body established in Belarus whose proprietary rights are directly or indirectly owned for more than 50 % by an entity listed in Annex V.
