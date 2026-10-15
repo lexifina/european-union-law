@@ -1,0 +1,3 @@
+# Article 2ab
+1. The Network Manager for air traffic management network functions of the single European sky shall support the Commission and the Member States in ensuring the implementation of, and compliance with, Articles 2a and 4(2) of this Decision. The Network Manager shall, in particular, reject all flight plans filed by aircraft operators indicating an intent to carry out activities over the territory of the Union or of Belarus that constitute a violation of the provisions of this Decision, such that the pilot is not permitted to fly.
+2. The Network Manager shall regularly supply to the Commission and Member States, based on the analysis of flight plans, reports on the implementation of Article 2a.

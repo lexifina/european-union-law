@@ -1,0 +1,2 @@
+# Article 2m
+Member States shall take the necessary action to limit the involvement in Belarus of multilateral development banks of which they are members, in particular the International Bank for Reconstruction and Development and the European Bank for Reconstruction and Development, including by voting against new loans or other forms of financing to the entities mentioned in Article 2i, except for those mentioned in paragraphs (2) and (3) thereof, and without affecting projects financing private sector support for small and medium enterprises.

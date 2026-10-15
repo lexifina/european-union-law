@@ -1,0 +1,6 @@
+# Article 2za
+1. It shall be prohibited to engage, directly or indirectly, in any transaction with a natural or legal person, entity or body that seeks, or cooperates in, the enforcement outside the Union of judgments satisfying claims referred to in Article 8h(1) of Regulation (EC) No 765/2006, or with natural or legal persons, entities or bodies that own or control those legal persons, entities or bodies, with the exception of lawyers and members of the judiciary, as listed in Annex VII.
+2. Unless they are otherwise prohibited, the prohibition in paragraph 1 shall not apply to transactions that are:
+(a) necessary for the purchase, import or transport of pharmaceutical, medical or agricultural and food products, including wheat and fertilisers, whose purchase, import and transport of which is allowed under this Decision;
+(b) strictly necessary to ensure access to judicial, administrative or arbitral proceedings in a Member State, as well as for the recognition or enforcement of a judgment or an arbitration award rendered in a Member State, provided that such transactions are consistent with the objectives of this Decision;
+(c) without prejudice to point (b) of this paragraph, strictly necessary to recover damages pursuant to Article 8h of Regulation (EC) No 765/2006.
