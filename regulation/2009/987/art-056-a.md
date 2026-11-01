@@ -1,0 +1,4 @@
+# Article 56a
+Enhanced measures of support and cooperation for unemployed persons who resided in a Member State other than the competent Member State
+1. The competent authorities or competent institutions of two or more Member States shall cooperate and may agree specific procedures and time limits concerning the follow-up to the unemployed person's situations as well as other measures to facilitate the job-seeking activities of unemployed persons who reside in a Member State other than the competent Member State.
+2. The Member States concerned shall ensure that unemployed persons referred to in Article 65 of the basic Regulation have access in each of their territories to the European network of employment services (EURES), and to the support services in cross-border regions, where available, in accordance with Regulation (EU) 2016/589 of the European Parliament and of the Council ( 1 ).
