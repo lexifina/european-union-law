@@ -1,0 +1,2 @@
+# Article 2b
+Article 2(2) shall not prevent financial or credit institutions in the Union from crediting frozen accounts where they receive funds transferred to the account of a listed natural or legal person, entity, body or group, provided that any additions to such accounts will also be frozen. The financial or credit institution shall inform the competent authorities about such transactions without delay.
