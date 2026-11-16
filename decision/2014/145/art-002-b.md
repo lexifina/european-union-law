@@ -1,0 +1,2 @@
+# Article 2b
+Leading businesspersons operating in Russia listed in the Annex pursuant to Article 1(1), point (e), and Article 2(1), point (g), who claim to have transferred ownership, control or economic benefit of their business interests on or after 24 February 2022 shall continue to be considered as leading businesspersons and maintained in the list set out in the Annex, unless sufficient, recent and reliable information demonstrates that they no longer meet the criteria set out in Article 1(1), point (e), and Article 2(1), point (g).
