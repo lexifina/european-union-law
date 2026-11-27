@@ -1,0 +1,3 @@
+# Article 8a
+1. The Council and the High Representative of the Union for Foreign Affairs and Security Policy (the 'High Representative') may process personal data in order to carry out their tasks under this Decision, in particular for preparing and making amendments to this Decision and its Annexes.
+2. For the purposes of this Decision, the Council and the High Representative are designated as 'controllers' within the meaning of point (8) of Article 3 of Regulation (EU) 2018/1725 of the European Parliament and of the Council, in relation to the processing activities necessary to accomplish the tasks referred to in paragraph 1.

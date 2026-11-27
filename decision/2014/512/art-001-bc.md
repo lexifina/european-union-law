@@ -1,0 +1,4 @@
+# Article 1bc
+1. It shall be prohibited to engage, directly or indirectly, in any transaction with a legal person, entity or body that is an entity providing crypto-asset services or is a platform enabling the exchange or transfer of crypto-assets and is established in a third country listed in Annex XXX.
+2. Annex XXX shall include only third countries that have been identified by the Council as having systematically and persistently failed to prevent the provision of crypto-asset services, or to prevent platforms exchanging or transferring crypto-assets, in frustration of the provisions of this Decision and Decision 2014/145/CFSP, or of Regulations (EU) No 269/2014 and (EU) No 833/2014.
+3. The prohibition in paragraph 1 shall not apply to transactions made by nationals of a Member State who are residents of a country listed in Annex XXX and were so before the relevant date indicated in that Annex.
