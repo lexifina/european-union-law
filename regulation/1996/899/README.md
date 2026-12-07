@@ -1,0 +1,10 @@
+# Commission Regulation (EC) No 899/96 of 20 May 1996 establishing the quantities to be allocated to importers from the Community quantitative quotas redistributed by Regulation (EC) No 612/96
+
+Regulation 1996/899 · 1 versions, from 1996-05-21 (latest in force: 1996-05-21) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31996R0899>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |
+| Article 3 | [art-003.md](art-003.md) | 0 |  |
+| Article 4 | [art-004.md](art-004.md) | 0 |  |

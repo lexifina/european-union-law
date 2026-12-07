@@ -1,0 +1,11 @@
+# Commission Regulation (EC) No 359/94 of 17 February 1994 on the sale by tender of beef held by certain intervention agencies
+
+Regulation 1994/359 · 1 versions, from 1994-02-18 (latest in force: 1994-02-18) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31994R0359>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |
+| Article 3 | [art-003.md](art-003.md) | 0 |  |
+| Article 4 | [art-004.md](art-004.md) | 0 |  |
+| Article 5 | [art-005.md](art-005.md) | 0 |  |

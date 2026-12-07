@@ -1,0 +1,8 @@
+# 69/266/EEC: Commission Decision of 18 July 1969 on the French systems of aid for research and the reorganization of production and distribution in the textile industry (Only the French text is authentic)
+
+Decision 1969/266 · 1 versions, from 1969-09-01 (latest in force: 1969-09-01) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31969D0266>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |

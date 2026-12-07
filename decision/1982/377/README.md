@@ -1,0 +1,8 @@
+# 82/377/EEC: Commission Decision of 19 May 1982 establishing that the apparatus described as 'Akashi - Scanning Electron Microscope, model ISI-DS-130' may not be imported free of Common Customs Tariff duties
+
+Decision 1982/377 · 1 versions, from 1982-06-15 (latest in force: 1982-06-15) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31982D0377>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |

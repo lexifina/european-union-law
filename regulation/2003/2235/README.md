@@ -1,0 +1,8 @@
+# Commission Regulation (EC) No 2235/2003 of 23 December 2003 laying down common rules for the application of Council Regulations (EC) No 1782/2003 and (EC) No 1868/94 as regards potato starch
+
+Regulation 2003/2235 · 1 versions, from 2003-12-31 (latest in force: 2003-12-31) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R2235>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |

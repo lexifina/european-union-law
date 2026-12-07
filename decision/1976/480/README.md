@@ -1,0 +1,9 @@
+# 76/480/EEC: Commission Decision of 13 April 1976 on the reform of agricultural structures in Italy pursuant to Directives 72/159/EEC, 72/160/EEC and 72/161/EEC of 17 April 1972 (Only the Italian text is authentic)
+
+Decision 1976/480 · 1 versions, from 1976-05-26 (latest in force: 1976-05-26) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31976D0480>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |
+| Article 3 | [art-003.md](art-003.md) | 0 |  |

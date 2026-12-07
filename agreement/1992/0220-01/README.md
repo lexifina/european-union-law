@@ -1,0 +1,7 @@
+# Agreement in the form of an exchange of letters between the European Economic Community and the Kingdom of Norway on the adaptation of the Agreement concerning reciprocal trade in cheese
+
+Agreement 21992A0220(01) · 1 versions, from 1992-02-04 (latest in force: 1992-02-04) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:21992A0220(01)>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Text | [text.md](text.md) | 0 |  |
