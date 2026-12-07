@@ -1,0 +1,9 @@
+# 90/640/EEC: Council Decision of 3 December 1990 authorizing the Federal Republic of Germany to grant an exemption from Articles 14 and 15 of the Sixth Directive 77/388/EEC on the harmonization of the laws of the Member States relating to turnover taxes for Soviet armed forces stationed on the territory of the Federal Republic of Germany
+
+Decision 1990/640 · 1 versions, from 1990-10-03 (latest in force: 1990-10-03) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31990D0640>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |
+| Article 3 | [art-003.md](art-003.md) | 0 |  |

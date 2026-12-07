@@ -1,0 +1,8 @@
+# 96/161/EC: Council Decision of 29 January 1996 on the conclusion by the European Committee of the Interim Agreement on trade and trade-related matters between the European Community, the European Coal and Steel Community and the European Atomic Energy Community, of the one part, and the Republic of Moldova, of the other part
+
+Decision 1996/161 · 1 versions, from 1996-01-29 (latest in force: 1996-01-29) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31996D0161>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |

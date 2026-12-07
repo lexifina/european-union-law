@@ -1,0 +1,8 @@
+# Decision of the European Central Bank of 23 December 1999 on the approval of the volume of coin issuance in 2000 (ECB/1999/11)
+
+Decision 2000/9 · 1 versions, from 1999-12-23 (latest in force: 1999-12-23) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000D0009>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |

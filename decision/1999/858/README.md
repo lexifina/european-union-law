@@ -1,0 +1,9 @@
+# 1999/858/EC: Council Decision of 6 December 1999 on the principles, priorities, intermediate objectives and conditions contained in the Accession Partnership with the Czech Republic
+
+Decision 1999/858 · 1 versions, from 1999-12-29 (latest in force: 1999-12-29) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31999D0858>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |
+| Article 3 | [art-003.md](art-003.md) | 0 |  |

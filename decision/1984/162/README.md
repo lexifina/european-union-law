@@ -1,0 +1,8 @@
+# 84/162/EEC: Commission Decision of 8 March 1984 establishing that the five apparatus described as 'Davidson - Multichannel Analyzer, model 1056' may be imported free of Common Customs Tariff duties
+
+Decision 1984/162 · 1 versions, from 1984-03-08 (latest in force: 1984-03-08) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31984D0162>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Article 1 | [art-001.md](art-001.md) | 0 |  |
+| Article 2 | [art-002.md](art-002.md) | 0 |  |
