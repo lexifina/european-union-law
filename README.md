@@ -234,7 +234,7 @@ The author of a commit is the act that made the change, with an e-mail address t
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 The source is the Publications Office's Cellar repository: its SPARQL service lists the acts and their consolidated versions, and each document is read as English XHTML. Lexifina's code reads the documents into `corpus.json`, and the shared builder `tools/build.py` writes the history with `git fast-import`.
 
