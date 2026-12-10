@@ -3002,6 +3002,55 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0600",
    "versions": [
     {
+     "from": "2014-07-02",
+     "units": 55,
+     "source_url": "http://publications.europa.eu/resource/celex/32014R0600",
+     "sha256": "862e2a881f65340e750d00dc5c88ad8c3564afa74111c8208f25ca2c66512975",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2015-10-15",
+     "units": 55,
+     "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20140702",
+     "sha256": "165fa3e78f48f7a4542a5da5ccaf751942a40d51214adae2ef77e7e964b3113b",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2016-07-01",
+     "units": 55,
+     "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20160701",
+     "sha256": "78b01c9b5166a014543af996e24274cf30164e1e99e543358dc5c0d7058e7b1e",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2020-03-26",
+     "units": 56,
+     "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20200326",
+     "sha256": "9dad18424e7d4b8e89c599fef2d5302702021c5b1267e1f2ee5a0f3d5a745edd",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2020-07-04",
+     "units": 56,
+     "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20200704",
+     "sha256": "d09d364f734a6ef1130fab8c5d3a869597f7c164258ee70fb48a176e0cf3e42b",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2021-06-26",
+     "units": 56,
+     "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20210626",
+     "sha256": "35ca40c885cd5b176213893c0972ed224843108a69e29a59a67ba453f49add10",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2022-01-01",
+     "units": 82,
+     "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20220101",
+     "sha256": "22974c0a636bdc6078a6a0e4de81ef8915f06f3d4a0afb3e4edb9bdf6abff2cf",
+     "found_later": "2026-12-13"
+    },
+    {
      "from": "2024-01-09",
      "units": 83,
      "source_url": "http://publications.europa.eu/resource/celex/02014R0600-20240109",
@@ -3286,6 +3335,13 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020L1828",
    "versions": [
     {
+     "from": "2020-12-24",
+     "units": 26,
+     "source_url": "http://publications.europa.eu/resource/celex/32020L1828",
+     "sha256": "a601462b9a186d41f1098e6103acfc199e66c264cdf86ed560a246b3461c30bc",
+     "found_later": "2026-12-13"
+    },
+    {
      "from": "2024-12-13",
      "units": 26,
      "source_url": "http://publications.europa.eu/resource/celex/02020L1828-20241213",
@@ -3485,6 +3541,20 @@
    "title": "Directive (EU) 2024/1760 of the European Parliament and of the Council of 13 June 2024 on corporate sustainability due diligence and amending Directive (EU) 2019/1937 and Regulation (EU) 2023/2859 (Text with EEA relevance)",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1760",
    "versions": [
+    {
+     "from": "2024-07-25",
+     "units": 39,
+     "source_url": "http://publications.europa.eu/resource/celex/32024L1760",
+     "sha256": "727260144e8f968673eb4d2c275606eb07f35035c18895ac58883cf0d51184b3",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2025-04-17",
+     "units": 39,
+     "source_url": "http://publications.europa.eu/resource/celex/02024L1760-20250417",
+     "sha256": "3433315063fe524b64788ea4fa92c9e43dd1e4346f5404d47af9e276363ba3df",
+     "found_later": "2026-12-13"
+    },
     {
      "from": "2026-03-18",
      "units": 38,
@@ -6839,6 +6909,20 @@
    "title": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 amending Regulation (EU) No 537/2014, Directive 2004/109/EC, Directive 2006/43/EC and Directive 2013/34/EU, as regards corporate sustainability reporting (Text with EEA relevance)",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2464",
    "versions": [
+    {
+     "from": "2023-01-05",
+     "units": 17,
+     "source_url": "http://publications.europa.eu/resource/celex/32022L2464",
+     "sha256": "6ad8df8d05b75c4caf19c926db0afc86c725872bb3342c4d7cd2544dd6c29837",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2025-04-17",
+     "units": 17,
+     "source_url": "http://publications.europa.eu/resource/celex/02022L2464-20250417",
+     "sha256": "a2b916a3c6d5d9fab6ebc87b16e2417314b01d24e5a434e453a81d17f7dfb098",
+     "found_later": "2026-12-13"
+    },
     {
      "from": "2026-03-18",
      "units": 17,
@@ -14413,6 +14497,20 @@
    "title": "Directive 2009/136/EC of the European Parliament and of the Council of 25 November 2009 amending Directive 2002/22/EC on universal service and users’ rights relating to electronic communications networks and services, Directive 2002/58/EC concerning the processing of personal data and the protection of privacy in the electronic communications sector and Regulation (EC) No 2006/2004 on cooperation between national authorities responsible for the enforcement of consumer protection laws (Text with EEA relevance)",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0136",
    "versions": [
+    {
+     "from": "2009-12-19",
+     "units": 10,
+     "source_url": "http://publications.europa.eu/resource/celex/32009L0136",
+     "sha256": "e27ca3dd1909b4c84f090d70404a299cee980c27009c8047ec5cba52306e2e67",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2013-09-10",
+     "units": 10,
+     "source_url": "http://publications.europa.eu/resource/celex/02009L0136-20091219",
+     "sha256": "691af172e3e0ee369e6f51c6bfdf43baaf46cfa37345cf2af8d8014a8dab6fe5",
+     "found_later": "2026-12-13"
+    },
     {
      "from": "2020-12-21",
      "units": 5,
@@ -56302,6 +56400,20 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
    "versions": [
     {
+     "from": "2024-06-29",
+     "units": 49,
+     "source_url": "http://publications.europa.eu/resource/celex/32024R1735",
+     "sha256": "9a5a9deb7fbab771fc0611b05f7081edda5e9f99a82cba8ae3b64082a18622d9",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2025-02-05",
+     "units": 49,
+     "source_url": "http://publications.europa.eu/resource/celex/02024R1735-20240628",
+     "sha256": "0ec7c5e2d39402641ecdb910df8a357e4f830aca8b52779a9eab31d4853107bb",
+     "found_later": "2026-12-13"
+    },
+    {
      "from": "2025-08-17",
      "units": 49,
      "source_url": "http://publications.europa.eu/resource/celex/02024R1735-20250817",
@@ -70484,6 +70596,27 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1230",
    "versions": [
     {
+     "from": "2023-07-19",
+     "units": 54,
+     "source_url": "http://publications.europa.eu/resource/celex/32023R1230",
+     "sha256": "45172093d5547c21c9f7d5da2628e5c630b5e7e586e163aff6b7c936ded17b48",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2023-07-19",
+     "units": 54,
+     "source_url": "http://publications.europa.eu/resource/celex/02023R1230-20230629",
+     "sha256": "41034330324f2287d7b57a2e1fe5e91d5efc8efaa79dd582b1e91313c12c4b57",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2026-05-29",
+     "units": 59,
+     "source_url": "http://publications.europa.eu/resource/celex/02023R1230-20260529",
+     "sha256": "cd9f5f96ed5bb9a38de4a541453eb832d9cad40c54c42ec7e7a6f548a88b4302",
+     "found_later": "2026-12-13"
+    },
+    {
      "from": "2026-07-27",
      "units": 59,
      "source_url": "http://publications.europa.eu/resource/celex/02023R1230-20260727",
@@ -73647,6 +73780,20 @@
    "title": "Regulation (EU) 2023/1804 of the European Parliament and of the Council of 13 September 2023 on the deployment of alternative fuels infrastructure, and repealing Directive 2014/94/EU (Text with EEA relevance)",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804",
    "versions": [
+    {
+     "from": "2023-10-12",
+     "units": 26,
+     "source_url": "http://publications.europa.eu/resource/celex/32023R1804",
+     "sha256": "e368077f6db89bd6a2c7615bf85e56d256ccb2cb583e08d2d5b64f1979b9a04d",
+     "found_later": "2026-12-13"
+    },
+    {
+     "from": "2025-04-14",
+     "units": 26,
+     "source_url": "http://publications.europa.eu/resource/celex/02023R1804-20250414",
+     "sha256": "35f9f63ae9bf3ba8f45a9a841a7c5a2b0e30ba7ea36d43dc90e05451e0d47534",
+     "found_later": "2026-12-13"
+    },
     {
      "from": "2026-01-08",
      "units": 26,
@@ -97601,6 +97748,13 @@
    "title": "Regulation (EU) 2021/1230 of the European Parliament and of the Council of 14 July 2021 on cross-border payments in the Union (codification) (Text with EEA relevance)",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R1230",
    "versions": [
+    {
+     "from": "2021-08-19",
+     "units": 16,
+     "source_url": "http://publications.europa.eu/resource/celex/32021R1230",
+     "sha256": "3d55c26f2eb99d8809222a0de4ad9c5ad5ddfffa34c368bb14872b977dbd3045",
+     "found_later": "2026-12-13"
+    },
     {
      "from": "2024-04-08",
      "units": 16,
@@ -598564,6 +598718,13 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1799",
    "versions": [
     {
+     "from": "2024-07-30",
+     "units": 24,
+     "source_url": "http://publications.europa.eu/resource/celex/32024L1799",
+     "sha256": "38823b909d6f60474fc4da19461f7c9a005716a65db30af909d622211531dac1",
+     "found_later": "2026-12-13"
+    },
+    {
      "from": "2026-07-31",
      "units": 24,
      "source_url": "http://publications.europa.eu/resource/celex/02024L1799-20260731",
@@ -629690,6 +629851,32 @@
      "units": 2,
      "source_url": "http://publications.europa.eu/resource/celex/42026D2236",
      "sha256": null
+    }
+   ]
+  },
+  {
+   "slug": "product-liability-directive",
+   "short": "Directive 85/374",
+   "title": "Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, regulations and administrative provisions of the Member States concerning liability for defective products",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31985L0374",
+   "versions": [
+    {
+     "from": "1985-07-30",
+     "units": 22,
+     "source_url": "http://publications.europa.eu/resource/celex/31985L0374",
+     "sha256": "fd46a8abd9ab913556cb92676352e18759210db90f4cdd6c3c6578302fb18a04"
+    },
+    {
+     "from": "1999-06-04",
+     "units": 22,
+     "source_url": "http://publications.europa.eu/resource/celex/01985L0374-19990604",
+     "sha256": "0908fef13ebe319fa77b07d07bf52e2f46ca99499a1cf681621e75edb01a10a8"
+    },
+    {
+     "from": "2026-12-09",
+     "units": 0,
+     "source_url": "http://publications.europa.eu/resource/celex/32024L2853",
+     "sha256": "5f20d9d33eb307683419f481f0e661e1be9d2daf186780a65c20d7690bf940b5"
     }
    ]
   }

@@ -1,6 +1,8 @@
 # Regulation (EU) 2024/1735 of the European Parliament and of the Council of 13 June 2024 on establishing a framework of measures for strengthening Europe’s net-zero technology manufacturing ecosystem and amending Regulation (EU) 2018/1724 (Text with EEA relevance)
 
-Regulation 2024/1735 · 1 versions, from 2025-08-17 (latest in force: 2025-08-17) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735>
+Regulation 2024/1735 · 3 versions, from 2024-06-29 (latest in force: 2025-08-17) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735>
+
+Versions from 2024-06-29 to 2025-08-16 were found later and are back-filled (2026-12-13) as 3 correction commits (Kind: correction) on top of the history, followed by 0 tip-restore steps; tools/on.py reads them by date. The table counts changes over every version.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -26,7 +28,7 @@ Regulation 2024/1735 · 1 versions, from 2025-08-17 (latest in force: 2025-08-17
 | Article 20 | [art-020.md](art-020.md) | 0 |  |
 | Article 21 | [art-021.md](art-021.md) | 0 |  |
 | Article 22 | [art-022.md](art-022.md) | 0 |  |
-| Article 23 | [art-023.md](art-023.md) | 0 |  |
+| Article 23 | [art-023.md](art-023.md) | 1 | 2025-02-05 |
 | Article 24 | [art-024.md](art-024.md) | 0 |  |
 | Article 25 | [art-025.md](art-025.md) | 0 |  |
 | Article 26 | [art-026.md](art-026.md) | 0 |  |
@@ -51,5 +53,5 @@ Regulation 2024/1735 · 1 versions, from 2025-08-17 (latest in force: 2025-08-17
 | Article 45 | [art-045.md](art-045.md) | 0 |  |
 | Article 46 | [art-046.md](art-046.md) | 0 |  |
 | Article 47 | [art-047.md](art-047.md) | 0 |  |
-| Article 48 | [art-048.md](art-048.md) | 0 |  |
+| Article 48 | [art-048.md](art-048.md) | 1 | 2025-02-05 |
 | Article 49 | [art-049.md](art-049.md) | 0 |  |
