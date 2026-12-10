@@ -1,6 +1,8 @@
 # Directive (EU) 2020/1828 of the European Parliament and of the Council of 25 November 2020 on representative actions for the protection of the collective interests of consumers and repealing Directive 2009/22/EC (Text with EEA relevance)
 
-Directive 2020/1828 · 1 versions, from 2024-12-13 (latest in force: 2024-12-13) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020L1828>
+Directive 2020/1828 · 2 versions, from 2020-12-24 (latest in force: 2024-12-13) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020L1828>
+
+Versions from 2020-12-24 to 2024-12-12 were found later and are back-filled (2026-12-13) as 1 correction commit (Kind: correction) on top of the history, followed by 0 tip-restore steps; tools/on.py reads them by date. The table counts changes over every version.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

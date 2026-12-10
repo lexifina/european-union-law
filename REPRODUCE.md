@@ -44935,3 +44935,30 @@ Left out of this append, to be added when read again:
 - an article heading runs into the article before it in the text read: 514 (11997D/TXT, 12001C/TXT, 12007L/PRO/B/01, 12007L/TXT, 21979A0412(07), 21989D1026(02), 21989D1223(01), 21990A0118(01), ...)
 - the source has only the title, no text: 13 (21993D0202(01), 21994A0103(51), 21994A0103(52), 21994A0103(57), 21994A0103(68), 21998A0213(03), 22001A0404(01), 22001A0404(02), ...)
 - no text in any language from the source: 23 (12005S, 11993R, 32009Q1202(01), 22015A1023(01), 22009A0807(01), 22008A1203(01), 22010A0127(01), 22006A0513(01), ...)
+
+## Earlier versions found later (2026-12-13)
+
+52 commits were added on top of `cee7ccdd5d7f`; nothing before them was changed. Their texts come from the Publications Office (Cellar REST, English XHTML; one PDF), retrieved 2026-12-13, and their days from Cellar's SPARQL service and the acts themselves.
+
+- **Back-fills** (`Kind: correction`): a version of an act main holds, in force before the oldest version main has, is a correction commit on top of the history, dated noon Europe/Brussels on its day and credited to the instrument that made its words (the act as published in the Official Journal; for a later consolidated version, one commit per amending act or corrigendum whose marker is new in it, and the publisher for changes with no such marker, as for every version here). Trailers: `In-force`, `In-force-evidence`, `Corrects: <act> <from>..<day before the next version>`, `Supersedes: none`, `Reason`, `Act-path`, `Source`, `Source-sha256`, `Found-Via` (a public repository that cites the version), and one `Files` line per file of the version: the first commit of a day names the whole text in force on those days.
+- **Tip restore**: the back-fills change the act's files at the tip, so the text in force now is restored after them one published commit at a time, oldest first, each step credited to the author of that commit (`Supersedes:` it, open `Corrects` range, `Reason: the text in force now, restored at the tip after the corrections to earlier versions (step i of n: …)`). Its tree for the act equals that commit's, so `git blame` on today's text names the same acts as before, and after the last step the act at the tip equals the published head.
+- **Reading**: `tools/on.py` applies corrections by date (the rule in its source); every day main held before reads as it did, and today's text is unchanged.
+- **Consolidated versions dated on or before the version before them** (a corrigendum to the text as first published) are dated by the publication of the newest corrigendum they credit, or else on the same day as the version before them (Regulation (EU) 2023/1230: its corrigendum of 4 July 2023 predates its entry into force, so the corrected text is the one in force from 19 July 2023).
+- **New act**: Council Directive 85/374/EEC (`product-liability-directive/`) was not held. It is appended as ordinary commits in the record's format: the act as notified on 30 July 1985 (a directive took effect on notification; the Official Journal footnote to Article 19 gives the day), Directive 1999/34/EC from 4 June 1999, and the repeal by Directive (EU) 2024/2853 with effect from 9 December 2026 (its Article 21), a commit that removes the act's files, credited to 2024/2853; the directive continues to apply to products placed on the market or put into service before that day. The 1999 consolidated version is published as PDF only and its text layer drops spaces, so the 1999 text is the 1985 Official Journal text with the words Directive 1999/34/EC prints in its Article 1 (OJ L 141, 4.6.1999), accepted only because it equals the PDF letter for letter, whitespace aside. The footnote call in Article 19(1) is left out, as everywhere here.
+
+| Act | Versions found later | Back-fill commits | Restore steps | Source |
+| --- | --- | ---: | ---: | --- |
+| `directive/2009/136/` | 2009-12-19, 2013-09-10 | 3 | 1 | 32009L0136, 02009L0136-20091219 |
+| `representative-actions-directive/` | 2020-12-24 | 1 | 0 | 32020L1828 |
+| `directive/2022/2464/` | 2023-01-05, 2025-04-17 | 3 | 1 | 32022L2464, 02022L2464-20250417 |
+| `csddd/` | 2024-07-25, 2025-04-17 | 4 | 1 | 32024L1760, 02024L1760-20250417 |
+| `directive/2024/1799/` | 2024-07-30 | 1 | 1 | 32024L1799 |
+| `regulation/2021/1230/` | 2021-08-19 | 1 | 1 | 32021R1230 |
+| `regulation/2023/1230/` | 2023-07-19, 2023-07-19, 2026-05-29 | 3 | 1 | 32023R1230, 02023R1230-20230629, 02023R1230-20260529 |
+| `regulation/2023/1804/` | 2023-10-12, 2025-04-14 | 2 | 0 | 32023R1804, 02023R1804-20250414 |
+| `regulation/2024/1735/` | 2024-06-29, 2025-02-05 | 3 | 0 | 32024R1735, 02024R1735-20240628 |
+| `mifir/` | 2014-07-02, 2015-10-15, 2016-07-01, 2020-03-26, 2020-07-04, 2021-06-26, 2022-01-01 | 17 | 5 | 32014R0600, 02014R0600-20140702, 02014R0600-20160701, 02014R0600-20200326, 02014R0600-20200704, 02014R0600-20210626, 02014R0600-20220101 |
+
+Totals: 38 back-fill commits, 11 restore steps, 3 commits of a new act.
+
+Left out: versions EUR-Lex lists but publishes no text of (02022L2464-20221216, 02024L1760-20240705, 02023R1804-20230922, 01985L0374-19850730: the text as published covers their days); consolidated versions that print the same articles as the version before them (02020L1828-20230502, -20240217, -20240718: they change annexes, which are not recorded). Newer consolidated versions than the newest held (02014R0600-20251123, 02020L1828-20250912, -20260802) are not added here.

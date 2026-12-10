@@ -1,6 +1,8 @@
 # Regulation (EU) 2023/1804 of the European Parliament and of the Council of 13 September 2023 on the deployment of alternative fuels infrastructure, and repealing Directive 2014/94/EU (Text with EEA relevance)
 
-Regulation 2023/1804 · 1 versions, from 2026-01-08 (latest in force: 2026-01-08) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804>
+Regulation 2023/1804 · 3 versions, from 2023-10-12 (latest in force: 2026-01-08) · <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804>
+
+Versions from 2023-10-12 to 2026-01-07 were found later and are back-filled (2026-12-13) as 2 correction commits (Kind: correction) on top of the history, followed by 0 tip-restore steps; tools/on.py reads them by date. The table counts changes over every version.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -23,7 +25,7 @@ Regulation 2023/1804 · 1 versions, from 2026-01-08 (latest in force: 2026-01-08
 | Article 17 | [art-017.md](art-017.md) | 0 |  |
 | Article 18 | [art-018.md](art-018.md) | 0 |  |
 | Article 19 | [art-019.md](art-019.md) | 0 |  |
-| Article 20 | [art-020.md](art-020.md) | 0 |  |
+| Article 20 | [art-020.md](art-020.md) | 1 | 2025-04-14 |
 | Article 21 | [art-021.md](art-021.md) | 0 |  |
 | Article 22 | [art-022.md](art-022.md) | 0 |  |
 | Article 23 | [art-023.md](art-023.md) | 0 |  |
