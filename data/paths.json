@@ -44807,6 +44807,74 @@
   [
    "(teu|tfeu|charter)",
    "treaties/\\1"
-  ]
- ]
+  ],
+  [
+   "([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([0-9][0-9a-z-]*)",
+   "\\1/\\2/\\3"
+  ],
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Source": "(?i).*celex[:/][03](?P<year>19\\d\\d|20[0-2]\\d)R0*(?P<num>[1-9]\\d*)(?:\\D.*)?"
+   },
+   "to": "regulation/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Source": "(?i).*celex[:/][03](?P<year>19\\d\\d|20[0-2]\\d)L0*(?P<num>[1-9]\\d*)(?:\\D.*)?"
+   },
+   "to": "directive/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Source": "(?i).*celex[:/][03](?P<year>19\\d\\d|20[0-2]\\d)D0*(?P<num>[1-9]\\d*)(?:\\D.*)?"
+   },
+   "to": "decision/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Consolidated": "(?i).*celex[:/][03](?P<year>19\\d\\d|20[0-2]\\d)R0*(?P<num>[1-9]\\d*)(?:\\D.*)?"
+   },
+   "to": "regulation/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Consolidated": "(?i).*celex[:/][03](?P<year>19\\d\\d|20[0-2]\\d)L0*(?P<num>[1-9]\\d*)(?:\\D.*)?"
+   },
+   "to": "directive/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Consolidated": "(?i).*celex[:/][03](?P<year>19\\d\\d|20[0-2]\\d)D0*(?P<num>[1-9]\\d*)(?:\\D.*)?"
+   },
+   "to": "decision/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Act": "Regulation No (?P<num>[1-9]\\d*)/(?P<year>19\\d\\d|20[0-2]\\d)"
+   },
+   "to": "regulation/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Act": "Regulation (?P<year>20(?:1[5-9]|2\\d))/(?P<num>[1-9]\\d*)"
+   },
+   "to": "regulation/\\g<year>/\\g<num>"
+  },
+  {
+   "id": "[a-z][a-z0-9-]*",
+   "trailers": {
+    "Act": "Directive (?P<year>19\\d\\d|20[0-2]\\d)/(?P<num>[1-9]\\d*)"
+   },
+   "to": "directive/\\g<year>/\\g<num>"
+  }
+ ],
+ "unplaced": "hold"
 }
