@@ -14,7 +14,8 @@ Every act is in a folder by kind, year and number, as its CELEX number gives the
 | `tools/` | The reader (`on.py`), the builder and checks | | |
 | `vulnerabilities/`, `visualisations/` | Detector results and charts | | |
 
-Each article is one file (`art-001.md`); each act folder has a `README.md` listing its provisions.
+Each article is one file (`art-001.md`); each act folder has a `README.md` listing its provisions. The folder of an act that has ended
+holds only that `README.md`, which gives its dates; its articles are in the history, and `data/acts.json` records its end.
 
 ## Layout moves
 

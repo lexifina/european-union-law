@@ -44959,3 +44959,50 @@ Left out of this append, to be added when read again:
 Totals: 38 back-fill commits, 11 restore steps, 3 commits of a new act.
 
 Left out: versions EUR-Lex lists but publishes no text of (02022L2464-20221216, 02024L1760-20240705, 02023R1804-20230922, 01985L0374-19850730: the text as published covers their days); consolidated versions that print the same articles as the version before them (02020L1828-20230502, -20240217, -20240718: they change annexes, which are not recorded). Newer consolidated versions than the newest held (02014R0600-20251123, 02020L1828-20250912, -20260802) are not added here.
+
+## Acts appended on 2026-12-30, with their status
+
+8694 acts the record did not hold, on top of `b3feb9e27378`: 243 in force and 8451 that have ended. They come from a comparison
+with a second collection of the Official Journal's acts, mostly of 2004 to 2016. Nothing before them was changed.
+
+- Status: for every act, the Publications Office's own record (Cellar, SPARQL service, 2026-12-30): whether it is in force, its first
+  day and its last day. An act is added as in force only if that record says so. An act that has ended is added with its first
+  day and leaves the record on the day after its last day (`Kind: end`). 9999-12-31 is the source's mark for no end and
+  1001-01-01 for an unknown day; neither is used as a date.
+- Text: the articles, from the Official Journal's XML (Formex 4), read by `tools/formex.py`, or from the web text, read by
+  `tools/webtext.py`. An act in force with a consolidated version has the latest one (109 acts). The others are as published;
+  1245 of them were amended later, and their commits say that those changes are not here.
+- Language: 13 acts are in French and 28 in German, where the source has no English text.
+- Where the source also gives an earlier day, before the act was made, from which it has effect, the act is dated by its entry into
+  force and its commit names the earlier day.
+- Signatures, recitals, footnotes and annexes are not recorded, as for every act here.
+- Corrigenda: 12 are applied, where the words they replace stand exactly in an article this record holds (`Kind: correction`).
+- `corpus.json`: `history_from` was 1001-01-01, the source's mark for an unknown day; the earliest real day in the record is
+  1952-02-20. `checked_on` was earlier than the newest text.
+- Checks: 90 of the new acts, taken at random, were compared with the source's web text: all but one of their 2,409 lines stand
+  in it word for word, and that one differs only in how a list is laid out. 79 acts already held were read again from XML
+  and agree with the published articles, apart from line breaks, empty footnote marks, a chapter heading at the end of an
+  article, and Regulation 198/2009, where the published Article 2 also holds the text of Article 3.
+- Corpus part: `corpus.d/2026-12-30-acts.jsonl`, sha256 `6d4331e374f2876ea554ec13d7a8913059d20de3e2227425b28d9ddbebf33e29` (41457209 bytes).
+
+Not added:
+
+- consolidated text not available: 19 (11972B/TXT, 11994N/TXT, 12012J/TXT, 22008A0227(01), 31980D1096, 31984R0219, ...)
+- not in force, and the source gives no first day: not known to have taken effect: 374 (12004V/TXT, 22011A0409(01), 22011A0611(01), 22012A0621(01), 22012A1222(01), 22012A1229(01), ...)
+- the Publications Office does not say whether the act is in force: 7383 (22012A0714(01), 22013A0306(01), 22014A1219(02), 22020A1231(04), 22025A00867, 32004R0002, ...)
+- not in force, and the source gives no end day: 34 (22026A02305, 32004R1108, 32005D0458, 32005R0379, 32007D0455, 32026D06441, ...)
+- the Publications Office has no record under this number: 12 (32026D0569, 32026D2559, 32026D2561, 32026D2564, 32026D2567, 32026D2572, ...)
+- only a PDF: not read here: 69 (11962E/TXT, 11965F/TXT, 11970F/TXT, 11975R/TXT, 11975X/TXT, 11985G/TXT, ...)
+- treaty documents: held for the Treaty history: 8 (11979H/TXT, 11985I/TXT, 12003T/TXT, 12005S/TXT, 12016A/TXT, 12016E/TXT, ...)
+- article numbers out of order: 21 (12007L/TXT, 22010A1104(01), 31981R1390, 31982D0378, 31982D0740, 31985R2799, ...)
+- no articles and no enacting words: 12 (12016P/TXT, 31985R3524, 31987R3805, 31997Y0705(01), 31997Y0712(01), 31998Y1030(01), ...)
+- an article heading runs into the article before: 127 (21979A0412(07), 21990A0118(01), 21998A0202(01), 21998A0220(01), 21998A0309(01), 21999A0226(01), ...)
+- articles do not start at 1: 1 (21994A1231(23))
+- an article has no text: 5 (22001A0404(01), 22001A0404(02), 22001A0404(03), 22002A0628(02), 31996D0004)
+- signatures run into the text: 1 (22004A0429(04))
+- the act cannot be told apart in the XML: 6 (22019A0808(01), 32024D3112, 32024D3123, 32024D3125, 32024D3200, 32024D3208)
+- its end day is before its first day in the source: 63 (32004D0022, 32004D0497, 32004D0612, 32004D0806, 32004D0830, 32004R1299, ...)
+- article titles unclear: 1 (32004R1895)
+- no folder rule: 1 (52019XB0308(01))
+- corrections of a title, recital, footnote or annex, or of words not found as quoted in the articles held: 57 (32024O0419R(01), 32024O2616R(01), 32025R1355R(02), 32022D0134R(01), 32022D0911R(01), 32022O0747R(01), ...)
+- corrections to acts this record does not hold: 9 (32024O1211R(01), 32021D1758R(01), 22004D0182R(02), 22006D0064R(01), 22006D0068R(01), 22007D0050R(01), ...)
